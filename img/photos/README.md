@@ -3,26 +3,32 @@
 Chaque photo a un **emplacement fixe** dans le site. Pour la remplacer après le shooting,
 il suffit d'enregistrer la nouvelle photo **sous le même nom de fichier** : aucun HTML à modifier.
 
-| Emplacement | Photo affichée aujourd'hui | Photo définitive attendue | Statut |
+| Fichier | Où | Format livré | Statut |
 |---|---|---|---|
-| Accueil, hero | `portrait-buste-provisoire.png` : vrai portrait existant, détouré (buste) | `hero-portrait.png` : PNG transparent en pied, ~1500 px de haut | **Provisoire (vraie photo)** |
-| « Parcours et expériences » | `../opt/portrait.jpg` : vrai portrait existant | `parcours-action.jpg` : JPEG vertical 3:4, 1500 × 2000 px, en activité | **Provisoire (vraie photo)** |
+| `hero-portrait.png` | Accueil : silhouette détourée entre le nom et le showreel | PNG transparent, ~1500 px de haut, rogné au ras de la silhouette | **Provisoire (image IA)** |
+| `parcours-action.jpg` | « Parcours et expériences » : photo en activité | JPEG vertical 3:4, 1500 × 2000 px | **Provisoire (image IA)** |
 
-## Images de référence IA
+## Statut actuel (choix de Lucas)
 
-Les images de référence générées par IA (`hero-portrait.png`, `parcours-action.jpg` en local) ne représentent
-pas Lucas : elles servent uniquement à préparer le shooting. Elles sont listées dans `.gitignore`,
-ne sont jamais versionnées et ne sont pas utilisées par le site publié.
+Les visuels IA restent volontairement en place comme **solution provisoire** pour la mise en page et la
+direction artistique, en attendant un shooting plus propre et plus à jour. Le portrait actuel de Lucas
+n'est pas utilisé comme image principale. L'étiquette « Image provisoire » reste affichée sur les deux images.
+
+## Avant toute publication
+
+Les deux fichiers ci-dessus sont des **images de référence générées par IA** : la personne
+représentée n'est pas Lucas. Elles ne doivent pas être publiées. Tant qu'elles sont en place,
+le site affiche une étiquette « Image provisoire » (attribut `data-placeholder` dans `index.html`).
 
 ## Après le shooting
 
 1. Détourer la photo en pied, l'exporter en PNG transparent et l'enregistrer en `hero-portrait.png`.
 2. Exporter la photo en activité en JPEG 3:4 et l'enregistrer en `parcours-action.jpg`.
-3. Retirer les deux lignes `img/photos/...` du fichier `.gitignore` (les vraies photos doivent être versionnées).
-4. Dans `index.html` :
-   - hero : `src="img/photos/hero-portrait.png"`, `width`/`height` du nouveau PNG, et retirer la classe `hero__figure--buste` ;
-   - Parcours : `src="img/photos/parcours-action.jpg" width="1500" height="2000"`, alt décrivant la photo, et retirer la classe `about__photo--portrait`.
-5. Supprimer `portrait-buste-provisoire.png`, lancer `node tools/build.mjs`, puis vérifier l'accueil à 1440, 768 et 375 px.
+3. Dans `index.html`, retirer les deux attributs `data-placeholder="Image provisoire"` et mettre à jour
+   `width`/`height` de la balise `<img>` du hero avec les dimensions du nouveau PNG.
+4. Retirer les deux lignes `img/photos/...` du fichier `.gitignore` : les images IA n'y sont jamais versionnées,
+   les vraies photos doivent l'être.
+5. Lancer `node tools/build.mjs`, puis vérifier l'accueil à 1440, 768 et 375 px.
 
 ---
 
