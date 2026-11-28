@@ -543,9 +543,9 @@ function indexRows() {
 }
 
 function featured() {
-  const pick = ['paysage-cotier', 'roze-communications', 'interieur-abandonne'].map((s) => projects.find((p) => p.slug === s));
+  const pick = ['paysage-cotier', 'roze-communications', 'lannion-coeur-de-ville-identite'].map((s) => projects.find((p) => p.slug === s));
   return pick.map((p, k) => `<a class="feature${k === 0 ? ' feature--lead' : ''}" href="projects/${p.slug}.html">
-            <span class="feature__media">${img(still(p.hero), p.title, { sizes: k === 0 ? '(min-width: 1024px) 58vw, 100vw' : '(min-width: 1024px) 38vw, 100vw', small: k !== 0 })}</span>
+            <span class="feature__media">${img(p.featureImg || still(p.hero), p.title, { sizes: k === 0 ? '(min-width: 1024px) 58vw, 100vw' : '(min-width: 1024px) 38vw, 100vw', small: k !== 0 })}</span>
             <span class="feature__meta"><span class="feature__title">${esc(p.title)}${p.titleSub ? ` — ${esc(p.titleSub)}` : ''}</span><span class="feature__tag">${esc(catText(p))} · ${esc(p.year)}</span></span>
           </a>`).join('\n          ');
 }

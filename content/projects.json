@@ -315,7 +315,8 @@
       "fonts": "https://fonts.googleapis.com/css2?family=Lilita+One&family=National+Park:wght@400;600&family=Playfair+Display:wght@400;600&display=swap",
       "pdf": "files/charte-graphique-lannion-coeur-de-ville.pdf",
       "pdfSize": "4,9 Mo"
-    }
+    },
+    "featureImg": "img/projets/lcv/selection.jpg"
   },
   {
     "slug": "paysage-cotier",
