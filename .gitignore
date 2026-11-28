@@ -20,7 +20,5 @@ node_modules/
 *.pem
 *.key
 
-# Images de référence générées par IA : jamais versionnées ni publiées.
-# Retirer ces deux lignes quand les vraies photos du shooting les remplacent (voir img/photos/README.md).
-img/photos/hero-portrait.png
-img/photos/parcours-action.jpg
+# Les images IA provisoires (img/photos/hero-portrait.png, parcours-action.jpg) sont publiées
+# volontairement en attendant le shooting : voir img/photos/README.md.
