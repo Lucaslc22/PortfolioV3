@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Le Calvez — Communication digitale, vidéo et 3D | Portfolio</title>
+  <meta name="description" content="Portfolio de Lucas Le Calvez, étudiant en 3e année de BUT MMI à Lannion : communication digitale, création de contenus, montage vidéo et 3D. Recherche un stage en communication digitale.">
+  <meta name="theme-color" content="#F5EFE4">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Lucas Le Calvez — Communication digitale, vidéo et 3D">
+  <meta property="og:description" content="Étudiant en 3e année de BUT MMI à Lannion. Recherche un stage en communication digitale.">
+  <meta property="og:image" content="videos/opt/showreel.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <script>
+    /* Introduction : une fois par session, seulement à l'arrivée sur l'accueil sans ancre,
+       jamais avec « réduire les animations ». Sécurité : l'écran d'attente disparaît au bout de 4 s quoi qu'il arrive. */
+    (function () {
+      try {
+        var d = document.documentElement;
+        if (!location.hash && !sessionStorage.getItem('llc-intro-vue') && 'animate' in d &&
+            !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          d.classList.add('ix-pending');
+          setTimeout(function () { d.classList.remove('ix-pending'); }, 4000);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css?v=ea063cde">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lucas Le Calvez",
+    "jobTitle": "Étudiant en BUT Métiers du Multimédia et de l'Internet",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "IUT de Lannion — Université de Rennes" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Lannion", "addressRegion": "Bretagne", "addressCountry": "FR" },
+    "knowsAbout": ["Communication digitale", "Stratégie social media", "Création de contenus", "Montage vidéo", "Modélisation 3D", "UX/UI design"],
+    "sameAs": ["https://www.linkedin.com/in/lucas-le-calvez/", "https://www.instagram.com/lucas_le_calvez_pro/"]
+  }
+  </script>
+</head>
+<body class="is-home">
+  <!-- build:header -->
+          <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-head" data-head>
+    <div class="wrap site-head__in">
+      <a class="brand" href="#top" aria-label="Lucas Le Calvez, accueil">
+        <img src="img/logo/monogramme-lucas-noir.svg" width="428" height="487" alt="">
+      </a>
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--small" href="CV-Lucas-Le-Calvez-Communication.pdf" download>CV <span class="sr">(PDF, 0,7 Mo)</span></a>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+    </div>
+    <div class="playhead" aria-hidden="true"><span data-playhead></span></div>
+  </header>
+          <!-- /build:header -->
+
+  <main id="contenu">
+    <!-- 00 — Ouverture -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <!-- Composition « Plateau » : le nom (deux plans), la silhouette détourée, le showreel.
+           Calques : « Lucas » derrière la silhouette, « Le Calvez » devant (halo crème), showreel sous la silhouette. -->
+      <div class="hero__stage">
+        <h1 class="hero__name" id="hero-title">
+          <span class="hero__n hero__n--back" data-enter>Lucas</span>
+          <span class="hero__n hero__n--front" data-enter>Le Calvez</span>
+        </h1>
+        <figure class="hero__figure hero__figure--buste">
+          <!-- En attendant le shooting : portrait réel existant, détouré (img/photos/README.md).
+               Photo définitive : img/photos/hero-portrait.png (436×1462) et retirer la classe hero__figure--buste. -->
+          <img src="img/photos/portrait-buste-provisoire.png" width="760" height="802" alt="" fetchpriority="high" data-enter>
+        </figure>
+      </div>
+
+      <div class="hero__reel">
+        <div class="player player--reel" data-player data-enter>
+          <video src="videos/opt/showreel.mp4" poster="videos/opt/showreel.jpg" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Showreel : extraits de mes animations 3D sous Blender"></video>
+          <div class="player__bar">
+            <span class="player__rec" aria-hidden="true">Showreel 3D</span>
+            <span class="player__tc" data-tc aria-hidden="true">00:00:00:00</span>
+            <button class="player__btn" type="button" data-toggle aria-pressed="false">Pause</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__text">
+        <p class="eyebrow" data-enter><span>Portfolio 2026</span><span>Lannion, Bretagne</span></p>
+        <p class="hero__lead" data-enter>Étudiant en 3<sup>e</sup> année de BUT MMI, je conçois des <strong>contenus vidéo, graphiques et 3D</strong> et des <strong>stratégies pour les réseaux sociaux</strong>.</p>
+        <p class="status" data-enter><span class="status__dot" aria-hidden="true"></span>Recherche un stage en communication digitale</p>
+        <div class="hero__actions" data-enter>
+          <a class="btn" href="#projets">Voir les projets</a>
+          <a class="btn btn--ghost" href="CV-Lucas-Le-Calvez-Communication.pdf" download>Télécharger mon CV <span class="sr">(PDF, 0,7 Mo)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <nav class="ruler" aria-label="Chapitres de la page">
+        <a href="#projets"><span>00:01</span>Projets</a>
+        <a href="#competences"><span>00:02</span>Compétences</a>
+        <a href="#parcours"><span>00:03</span>Parcours</a>
+        <a href="#contact"><span>00:04</span>Contact</a>
+      </nav>
+    </div>
+
+    <!-- 01 — Projets -->
+    <section class="section wrap" id="projets" aria-labelledby="projets-title">
+      <div class="section__head">
+        <p class="eyebrow"><span>00:01</span><span>Projets</span></p>
+        <h2 class="section__title" id="projets-title">Projets choisis</h2>
+      </div>
+
+      <div class="features">
+          <!-- build:featured -->
+          <a class="feature feature--lead" href="projects/paysage-cotier.html">
+            <span class="feature__media"><img src="videos/opt/awf-animation-2a2-lecalvez-lucas-paysage-blender.jpg" width="1600" height="900" alt="Paysage côtier" loading="lazy" decoding="async"></span>
+            <span class="feature__meta"><span class="feature__title">Paysage côtier</span><span class="feature__tag">3D · 2026</span></span>
+          </a>
+          <a class="feature" href="projects/roze-communications.html">
+            <span class="feature__media"><img src="img/projets/roze/yt-1-800.jpg" srcset="img/projets/roze/yt-1-800.jpg 800w, img/projets/roze/yt-1.jpg 1280w" sizes="(min-width: 1024px) 38vw, 100vw" width="1280" height="720" alt="Roze Communications" loading="lazy" decoding="async"></span>
+            <span class="feature__meta"><span class="feature__title">Roze Communications — Montage vidéo</span><span class="feature__tag">Audiovisuel · 2026</span></span>
+          </a>
+          <a class="feature" href="projects/interieur-abandonne.html">
+            <span class="feature__media"><img src="img/opt/int-vf-800.jpg" srcset="img/opt/int-vf-800.jpg 800w, img/opt/int-vf.jpg 1916w" sizes="(min-width: 1024px) 38vw, 100vw" width="1916" height="1076" alt="Intérieur abandonné" loading="lazy" decoding="async"></span>
+            <span class="feature__meta"><span class="feature__title">Intérieur abandonné</span><span class="feature__tag">3D · 2025</span></span>
+          </a>
+          <!-- /build:featured -->
+      </div>
+
+      <div class="index">
+        <div class="index__head">
+          <h3 class="index__label">Tous les projets</h3>
+          <div class="filters" role="group" aria-label="Filtrer les projets">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Tous <sup>14</sup></button>
+            <button class="filter" type="button" data-filter="comm" aria-pressed="false">Communication <sup>1</sup></button>
+            <button class="filter" type="button" data-filter="video" aria-pressed="false">Vidéo <sup>5</sup></button>
+            <button class="filter" type="button" data-filter="3d" aria-pressed="false">3D <sup>7</sup></button>
+            <button class="filter" type="button" data-filter="graphisme" aria-pressed="false">Graphisme <sup>2</sup></button>
+            <button class="filter" type="button" data-filter="web" aria-pressed="false">Web <sup>1</sup></button>
+          </div>
+        </div>
+        <ol class="index__list" data-index>
+          <!-- build:projects -->
+          <li class="index__row" data-cats="video">
+            <a href="projects/roze-communications.html" data-preview="img/projets/roze/yt-1-800.jpg">
+              <span class="index__num">01</span>
+              <img class="index__thumb" src="img/projets/roze/yt-1-800.jpg" srcset="img/projets/roze/yt-1-800.jpg 800w, img/projets/roze/yt-1.jpg 1280w" sizes="160px" width="1280" height="720" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Roze Communications</span>
+              <span class="index__tag">Montage vidéo · YouTube</span>
+              <span class="index__cat">Audiovisuel</span>
+              <span class="index__year">2026</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="comm video">
+            <a href="projects/bhz-coworking.html" data-preview="img/projets/bhz/cover-800.jpg">
+              <span class="index__num">02</span>
+              <img class="index__thumb" src="img/projets/bhz/cover-800.jpg" srcset="img/projets/bhz/cover-800.jpg 800w, img/projets/bhz/cover.jpg 1600w" sizes="160px" width="1600" height="900" alt="" loading="lazy" decoding="async">
+              <span class="index__title">BHZ Coworking</span>
+              <span class="index__tag">Création de contenus · Instagram</span>
+              <span class="index__cat">Communication digitale · Vidéo</span>
+              <span class="index__year">2026</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="graphisme">
+            <a href="projects/lannion-coeur-de-ville-identite.html" data-preview="img/projets/lcv/cover-800.jpg">
+              <span class="index__num">03</span>
+              <img class="index__thumb" src="img/projets/lcv/cover-800.jpg" srcset="img/projets/lcv/cover-800.jpg 800w, img/projets/lcv/cover.jpg 1600w" sizes="160px" width="1600" height="1001" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Lannion Cœur de Ville</span>
+              <span class="index__tag">Identité visuelle · Projet de groupe</span>
+              <span class="index__cat">Branding · Graphisme</span>
+              <span class="index__year">2026</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d">
+            <a href="projects/paysage-cotier.html" data-preview="videos/opt/awf-animation-2a2-lecalvez-lucas-paysage-blender.jpg">
+              <span class="index__num">04</span>
+              <img class="index__thumb" src="videos/opt/awf-animation-2a2-lecalvez-lucas-paysage-blender.jpg" width="1600" height="900" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Paysage côtier <span class="index__award">Prix</span></span>
+              <span class="index__tag">Texture &amp; Rendu · Blender</span>
+              <span class="index__cat">3D</span>
+              <span class="index__year">2026</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="video">
+            <a href="projects/interview-coeur-de-ville.html" data-preview="img/opt/miniature-itw-800.jpg">
+              <span class="index__num">05</span>
+              <img class="index__thumb" src="img/opt/miniature-itw-800.jpg" srcset="img/opt/miniature-itw-800.jpg 800w, img/opt/miniature-itw.jpg 1920w" sizes="160px" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Interview Lannion Cœur de Ville</span>
+              <span class="index__tag">Montage Vidéo · Production</span>
+              <span class="index__cat">Vidéo</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="graphisme">
+            <a href="projects/a-l-west-fest.html" data-preview="img/opt/affiche-alwestfest-800.jpg">
+              <span class="index__num">06</span>
+              <img class="index__thumb" src="img/opt/affiche-alwestfest-800.jpg" srcset="img/opt/affiche-alwestfest-800.jpg 800w, img/opt/affiche-alwestfest.jpg 1400w" sizes="160px" width="1400" height="1974" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Affiche À l'West Fest</span>
+              <span class="index__tag">Affiche · Identité événementielle</span>
+              <span class="index__cat">Graphisme</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="video">
+            <a href="projects/court-metrage.html" data-preview="img/opt/court-metrage-800.jpg">
+              <span class="index__num">07</span>
+              <img class="index__thumb" src="img/opt/court-metrage-800.jpg" srcset="img/opt/court-metrage-800.jpg 800w, img/opt/court-metrage.jpg 1920w" sizes="160px" width="1920" height="1202" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Court métrage</span>
+              <span class="index__tag">Réalisation · Production Audiovisuelle</span>
+              <span class="index__cat">Vidéo</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="video">
+            <a href="projects/demmain.html" data-preview="img/opt/miniature-demmain-800.jpg">
+              <span class="index__num">08</span>
+              <img class="index__thumb" src="img/opt/miniature-demmain-800.jpg" srcset="img/opt/miniature-demmain-800.jpg 800w, img/opt/miniature-demmain.jpg 1920w" sizes="160px" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+              <span class="index__title">deMMaIn</span>
+              <span class="index__tag">Documentaire · ESS</span>
+              <span class="index__cat">Vidéo</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d">
+            <a href="projects/ocean-arctique.html" data-preview="img/opt/glaciervfv2-800.jpg">
+              <span class="index__num">09</span>
+              <img class="index__thumb" src="img/opt/glaciervfv2-800.jpg" srcset="img/opt/glaciervfv2-800.jpg 800w, img/opt/glaciervfv2.jpg 1920w" sizes="160px" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Océan Arctique</span>
+              <span class="index__tag">Environnement 3D · Blender</span>
+              <span class="index__cat">3D</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d web">
+            <a href="projects/urbanball.html" data-preview="img/opt/miniature-urbanball-800.jpg">
+              <span class="index__num">10</span>
+              <img class="index__thumb" src="img/opt/miniature-urbanball-800.jpg" srcset="img/opt/miniature-urbanball-800.jpg 800w, img/opt/miniature-urbanball.jpg 1536w" sizes="160px" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+              <span class="index__title">UrbanBall</span>
+              <span class="index__tag">Direction Web · 3D · Article</span>
+              <span class="index__cat">3D · Web</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d">
+            <a href="projects/interieur-abandonne.html" data-preview="img/opt/int-vf-800.jpg">
+              <span class="index__num">11</span>
+              <img class="index__thumb" src="img/opt/int-vf-800.jpg" srcset="img/opt/int-vf-800.jpg 800w, img/opt/int-vf.jpg 1916w" sizes="160px" width="1916" height="1076" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Intérieur abandonné</span>
+              <span class="index__tag">Rendu Archi · Blender</span>
+              <span class="index__cat">3D</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d">
+            <a href="projects/diorama.html" data-preview="videos/opt/diorama-2a2-lecalvez-lucas.jpg">
+              <span class="index__num">12</span>
+              <img class="index__thumb" src="videos/opt/diorama-2a2-lecalvez-lucas.jpg" width="1080" height="1080" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Diorama</span>
+              <span class="index__tag">Minimalisme 3D · Animation</span>
+              <span class="index__cat">3D</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d">
+            <a href="projects/ile-flottante.html" data-preview="videos/opt/ilevf.jpg">
+              <span class="index__num">13</span>
+              <img class="index__thumb" src="videos/opt/ilevf.jpg" width="1600" height="900" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Île déserte</span>
+              <span class="index__tag">Concept Art · Animation Low-Poly</span>
+              <span class="index__cat">3D</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <li class="index__row" data-cats="3d">
+            <a href="projects/concept-iphone.html" data-preview="videos/opt/iphone.jpg">
+              <span class="index__num">14</span>
+              <img class="index__thumb" src="videos/opt/iphone.jpg" width="1600" height="900" alt="" loading="lazy" decoding="async">
+              <span class="index__title">Concept iPhone</span>
+              <span class="index__tag">Design Produit · Animation 3D</span>
+              <span class="index__cat">3D</span>
+              <span class="index__year">2025</span>
+            </a>
+          </li>
+          <!-- /build:projects -->
+        </ol>
+        <p class="sr" aria-live="polite" data-filter-status></p>
+      </div>
+    </section>
+
+    <!-- 02 — Compétences -->
+    <section class="section section--tint" id="competences" aria-labelledby="competences-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="eyebrow"><span>00:02</span><span>Compétences</span></p>
+          <h2 class="section__title" id="competences-title">Quatre pistes de travail</h2>
+        </div>
+
+        <ol class="tracks">
+          <li class="track track--pink">
+            <p class="track__id">V1</p>
+            <h3 class="track__name">Communication digitale</h3>
+            <ul class="track__clips">
+              <li>Stratégie social media</li>
+              <li>Création de contenus</li>
+              <li>Stratégie de communication</li>
+              <li>Études de marché</li>
+              <li>Audit et présentation orale</li>
+            </ul>
+          </li>
+          <li class="track track--blue">
+            <p class="track__id">V2</p>
+            <h3 class="track__name">Audiovisuel</h3>
+            <ul class="track__clips">
+              <li>Cadrage</li>
+              <li>Montage</li>
+              <li>Captation de son</li>
+              <li>Écriture de film</li>
+              <li>Étalonnage</li>
+            </ul>
+          </li>
+          <li class="track track--yellow">
+            <p class="track__id">V3</p>
+            <h3 class="track__name">Design et 3D</h3>
+            <ul class="track__clips">
+              <li>Modélisation 3D</li>
+              <li>Shading et lumière</li>
+              <li>Animation</li>
+              <li>Affiche et logo</li>
+            </ul>
+          </li>
+          <li class="track track--ink">
+            <p class="track__id">V4</p>
+            <h3 class="track__name">Web</h3>
+            <ul class="track__clips">
+              <li>UX/UI design</li>
+              <li>Wireframing et maquettage</li>
+            </ul>
+          </li>
+        </ol>
+
+        <div class="tools">
+          <h3 class="tools__label">Logiciels</h3>
+          <ul class="tools__list">
+            <li><img src="img/icons/premiere-pro.png" width="40" height="40" alt="" loading="lazy">Premiere Pro</li>
+            <li><img src="img/icons/davinci_resolve.png" width="40" height="40" alt="" loading="lazy">DaVinci Resolve</li>
+            <li><img src="img/icons/capcut.png" width="40" height="40" alt="" loading="lazy">CapCut</li>
+            <li><img src="img/icons/photoshop.png" width="40" height="40" alt="" loading="lazy">Photoshop</li>
+            <li><img src="img/icons/illustrator.png" width="40" height="40" alt="" loading="lazy">Illustrator</li>
+            <li><img src="img/icons/affinity_designer.png" width="40" height="40" alt="" loading="lazy">Affinity</li>
+            <li><img src="img/icons/canva.png" width="40" height="40" alt="" loading="lazy">Canva</li>
+            <li><img src="img/icons/figma.png" width="40" height="40" alt="" loading="lazy">Figma</li>
+            <li><img src="img/icons/blender.png" width="40" height="40" alt="" loading="lazy">Blender</li>
+            <li><img src="img/icons/vscode.png" width="40" height="40" alt="" loading="lazy">VS Code</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Parcours -->
+    <section class="section wrap" id="parcours" aria-labelledby="parcours-title">
+      <div class="section__head">
+        <p class="eyebrow"><span>00:03</span><span>Parcours</span></p>
+        <h2 class="section__title" id="parcours-title">Parcours et expériences</h2>
+      </div>
+
+      <div class="about">
+        <div class="about__side">
+          <figure class="about__photo about__photo--portrait">
+            <!-- En attendant le shooting : portrait réel existant.
+                 Photo définitive : img/photos/parcours-action.jpg (voir img/photos/README.md). -->
+            <img src="img/opt/portrait.jpg" width="900" height="1080" alt="Portrait de Lucas Le Calvez" loading="lazy" decoding="async">
+          </figure>
+          <p class="about__text">Originaire de Paimpol, j'étudie au département MMI de l'IUT de Lannion. Mon parcours relie la <strong>communication</strong>, la <strong>production audiovisuelle</strong> et le <strong>design</strong> : je conçois chaque projet de l'écriture jusqu'à l'étalonnage.</p>
+          <dl class="about__facts">
+            <div><dt>Langues</dt><dd>Anglais B1 · Espagnol A2</dd></div>
+            <div><dt>Mobilité</dt><dd>Permis B, véhiculé</dd></div>
+            <div><dt>À côté</dt><dd>Course à pied</dd></div>
+          </dl>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date">2025 — 2026</p>
+            <div>
+              <h3 class="timeline__title">Stage — Roze Communications</h3>
+              <p class="timeline__meta">11 semaines · Communication digitale d'un organisme de formation</p>
+              <ul>
+                <li>Refonte de la stratégie social media</li>
+                <li>Création de contenus pour les réseaux sociaux</li>
+                <li>Montage vidéo sur Premiere Pro</li>
+              </ul>
+              <p class="timeline__links">
+                <a class="link" href="projects/roze-communications.html">Voir mes montages YouTube</a>
+                <a class="link" href="projects/bhz-coworking.html">Voir mes créations de contenus pour BHZ Coworking</a>
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2025 — 2026</p>
+            <div>
+              <h3 class="timeline__title">Projet MMI — Lannion Cœur de Ville</h3>
+              <p class="timeline__meta">Développer la communication digitale de l'association</p>
+              <ul>
+                <li>Création du nouveau logo de Lannion Cœur de Ville</li>
+                <li>Stratégie de contenu Instagram</li>
+                <li>Conception et production de vidéos pour Instagram</li>
+              </ul>
+              <p class="timeline__links">
+                <a class="link" href="projects/lannion-coeur-de-ville-identite.html">Voir la refonte de l'identité visuelle</a>
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2025 — 2026</p>
+            <div>
+              <h3 class="timeline__title">Projet personnel — Paysage 3D sur Blender</h3>
+              <p class="timeline__meta"><span class="award award--inline"><span>Prix</span>Meilleure animation, À l'West Fest (IUT de Lannion)</span></p>
+              <ul>
+                <li>Travail sur le shader editor</li>
+                <li>Colorimétrie sur DaVinci Resolve</li>
+              </ul>
+              <a class="link" href="projects/paysage-cotier.html">Voir le projet</a>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2024 — 2027</p>
+            <div>
+              <h3 class="timeline__title">BUT Métiers du Multimédia et de l'Internet</h3>
+              <p class="timeline__meta">IUT de Lannion — Université de Rennes</p>
+              <ul>
+                <li>Production audiovisuelle et graphique</li>
+                <li>Gestion de projet</li>
+                <li>Communication et marketing</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date">2024</p>
+            <div>
+              <h3 class="timeline__title">Baccalauréat général — HGGSP et SES</h3>
+              <p class="timeline__meta">Lycée Kerraoul, Paimpol · Option sport</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- build:footer -->
+          <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <h2 class="foot-title">Un stage, un projet&nbsp;? Discutons<span>.</span></h2>
+      <div class="foot-actions">
+        <a class="btn btn--light" href="mailto:lecalvezlucas222@gmail.com">lecalvezlucas222@gmail.com</a>
+        <a class="btn btn--ghost-light" href="CV-Lucas-Le-Calvez-Communication.pdf" download>Télécharger mon CV</a>
+        <a class="link-light" href="https://www.linkedin.com/in/lucas-le-calvez/" target="_blank" rel="noopener">LinkedIn <span class="sr">(nouvel onglet)</span>↗</a>
+        <a class="link-light" href="https://www.instagram.com/lucas_le_calvez_pro/" target="_blank" rel="noopener">Instagram <span class="sr">(nouvel onglet)</span>↗</a>
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 Lucas Le Calvez · Lannion, Bretagne</span>
+        <a href="#top">Retour en haut ↑</a>
+      </div>
+    </div>
+  </footer>
+          <!-- /build:footer -->
+
+  <script src="js/intro.js?v=b4855364" defer></script>
+  <script src="js/script.js?v=309213cf" defer></script>
+</body>
+</html>

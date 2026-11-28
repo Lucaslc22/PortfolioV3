@@ -1,0 +1,991 @@
+[
+  {
+    "slug": "roze-communications",
+    "title": "Roze Communications",
+    "titleSub": "Montage vidéo",
+    "cats": [
+      "video"
+    ],
+    "catLabel": "Audiovisuel",
+    "year": "2026",
+    "tag": "Montage vidéo · YouTube",
+    "summary": "Montage de trois épisodes de la série d'interviews de Roze Communications, publiés sur YouTube.",
+    "punchline": "Trois rencontres, <em>trois montages</em>.<br>Pour la chaîne YouTube de Roze Communications.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Monteur vidéo"
+      },
+      {
+        "label": "Cadre",
+        "value": "Stage chez Roze Communications"
+      },
+      {
+        "label": "Logiciel",
+        "value": "Adobe Premiere Pro"
+      },
+      {
+        "label": "Année",
+        "value": "2026"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le contexte",
+        "text": "Pendant mon stage chez Roze Communications, j'ai réalisé le montage de plusieurs épisodes de la série d'interviews publiée sur sa chaîne YouTube. Chaque épisode part à la rencontre d'entrepreneuses du Trégor afin de découvrir leur parcours et leur activité."
+      },
+      {
+        "title": "Mon rôle",
+        "text": "J'ai participé aux tournages des interviews, en contribuant aux choix de cadrage et à la composition des plans. Ma mission principale était d'assurer le montage des épisodes sur Adobe Premiere Pro, jusqu'à leur version finale destinée à la diffusion sur YouTube."
+      },
+      {
+        "title": "Le format",
+        "text": "Des interviews longues, de 17 à 26 minutes, pensées pour YouTube : le montage doit garder le fil de la conversation et le rythme sur toute la durée."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/projets/roze/yt-1.jpg"
+    },
+    "gallery": [],
+    "stats": [
+      {
+        "value": "3 épisodes",
+        "label": "Montés pour YouTube"
+      },
+      {
+        "value": "1 h 05",
+        "label": "De programme au total"
+      }
+    ],
+    "episodes": [
+      {
+        "id": "kvbIxtP7a0g",
+        "ep": "Épisode 13",
+        "duration": "26 min",
+        "date": "20 mai 2026",
+        "thumb": "img/projets/roze/yt-1.jpg",
+        "title": "Lydia Maquillage Permanent à Perros-Guirec x Interview avec Roze Communications",
+        "text": "Lydia, gérante de Lydia Maquillage Permanent et d'ASKOL Cosmetics, raconte son parcours, la création de ses marques, sa gestion des réseaux sociaux et son engagement pour Octobre Rose.",
+        "guest": "Lydia — Lydia Maquillage Permanent"
+      },
+      {
+        "id": "bJx4eMWxxkY",
+        "ep": "Épisode 14",
+        "duration": "22 min",
+        "date": "31 mai 2026",
+        "thumb": "img/projets/roze/yt-2.jpg",
+        "title": "Estelle est esthéticienne à Pédernec - Interview Roze Communications x Es'tellement Belle",
+        "text": "Estelle, ancienne esthéticienne en institut, s'est installée à son compte à Pédernec. Elle revient sur la création de sa marque et sur sa façon de gérer Instagram et Facebook.",
+        "guest": "Estelle — Es'tellement Belle"
+      },
+      {
+        "id": "mMvSEXROED8",
+        "ep": "Épisode 15",
+        "duration": "17 min",
+        "date": "14 juin 2026",
+        "thumb": "img/projets/roze/yt-3.jpg",
+        "title": "Adeline & Sandrine - Gérantes de Adelys, cake truck dans le Trégor x Roze Communications",
+        "text": "Adeline et Sandrine, gérantes d'Adelys, racontent le passage d'un salon de thé à Lannion à un cake truck qui sillonne le Trégor chaque semaine.",
+        "guest": "Adeline et Sandrine — Adelys"
+      }
+    ]
+  },
+  {
+    "slug": "bhz-coworking",
+    "title": "BHZ Coworking",
+    "titleSub": "Création de contenus",
+    "cats": [
+      "comm",
+      "video"
+    ],
+    "catLabel": "Communication digitale · Vidéo",
+    "year": "2026",
+    "tag": "Création de contenus · Instagram",
+    "summary": "14 publications Instagram pour BHZ Coworking, réalisées pendant mon stage chez Roze Communications.",
+    "punchline": "<em>14 publications</em> pour un même client.<br>Pensées pour Instagram.",
+    "specs": [
+      {
+        "label": "Client",
+        "value": "BHZ Coworking"
+      },
+      {
+        "label": "Cadre",
+        "value": "Stage chez Roze Communications"
+      },
+      {
+        "label": "Rôle",
+        "value": "Création de contenus, montage"
+      },
+      {
+        "label": "Logiciel",
+        "value": "Adobe Premiere Pro"
+      },
+      {
+        "label": "Année",
+        "value": "2026"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le contexte",
+        "text": "Pendant mon stage chez Roze Communications, j'ai contribué aux contenus du compte Instagram de BHZ Coworking, client de Roze Communications. Ce travail a été réalisé <em>dans le cadre du stage</em>, et non lors d'une collaboration indépendante avec BHZ Coworking."
+      },
+      {
+        "title": "Les contenus",
+        "text": "Des formats variés pour un même compte : la série « 24 h dans la vie de… », des portraits de professionnels de Lannion, la présentation de l'espace et de ses offres, des publications de saison."
+      },
+      {
+        "title": "Mon travail",
+        "text": "J'ai participé au <em>montage des vidéos</em> sur Adobe Premiere Pro, en les adaptant aux formats et aux usages d'Instagram : vidéos verticales en 9:16, publications en 4:5."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/projets/bhz/cover.jpg"
+    },
+    "gallery": [],
+    "stats": [
+      {
+        "value": "14",
+        "label": "Publications"
+      },
+      {
+        "value": "11",
+        "label": "Formats verticaux 9:16"
+      }
+    ],
+    "feed": [
+      {
+        "id": "DY33x8ysfNQ",
+        "n": "01",
+        "img": "img/projets/bhz/ig-01.jpg",
+        "small": "img/projets/bhz/ig-01-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DZKv3WDMbzM",
+        "n": "02",
+        "img": "img/projets/bhz/ig-02.jpg",
+        "small": "img/projets/bhz/ig-02-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DZb_vk0Jtma",
+        "n": "03",
+        "img": "img/projets/bhz/ig-03.jpg",
+        "small": "img/projets/bhz/ig-03-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DZu0KG8sXHM",
+        "n": "04",
+        "img": "img/projets/bhz/ig-04.jpg",
+        "small": "img/projets/bhz/ig-04-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DZ7UZCURhRY",
+        "n": "05",
+        "img": "img/projets/bhz/ig-05.jpg",
+        "small": "img/projets/bhz/ig-05-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DaR2GAJR9RO",
+        "n": "06",
+        "img": "img/projets/bhz/ig-06.jpg",
+        "small": "img/projets/bhz/ig-06-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DapBh6isTSK",
+        "n": "07",
+        "img": "img/projets/bhz/ig-07.jpg",
+        "small": "img/projets/bhz/ig-07-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "Da28vYMDCY5",
+        "n": "08",
+        "img": "img/projets/bhz/ig-08.jpg",
+        "small": "img/projets/bhz/ig-08-360.jpg",
+        "ratio": "4:5"
+      },
+      {
+        "id": "DbIRHK-REb5",
+        "n": "09",
+        "img": "img/projets/bhz/ig-09.jpg",
+        "small": "img/projets/bhz/ig-09-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DbaTK06RH6z",
+        "n": "10",
+        "img": "img/projets/bhz/ig-10.jpg",
+        "small": "img/projets/bhz/ig-10-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DbsV5WsDKQE",
+        "n": "11",
+        "img": "img/projets/bhz/ig-11.jpg",
+        "small": "img/projets/bhz/ig-11-360.jpg",
+        "ratio": "4:5"
+      },
+      {
+        "id": "Db7xGwXgnHu",
+        "n": "12",
+        "img": "img/projets/bhz/ig-12.jpg",
+        "small": "img/projets/bhz/ig-12-360.jpg",
+        "ratio": "4:5"
+      },
+      {
+        "id": "Db-O8iZxz4R",
+        "n": "13",
+        "img": "img/projets/bhz/ig-13.jpg",
+        "small": "img/projets/bhz/ig-13-360.jpg",
+        "ratio": "9:16"
+      },
+      {
+        "id": "DcP9nb2xzzc",
+        "n": "14",
+        "img": "img/projets/bhz/ig-14.jpg",
+        "small": "img/projets/bhz/ig-14-360.jpg",
+        "ratio": "9:16"
+      }
+    ]
+  },
+  {
+    "slug": "lannion-coeur-de-ville-identite",
+    "title": "Lannion Cœur de Ville",
+    "titleSub": "Refonte de l'identité visuelle",
+    "cats": [
+      "graphisme"
+    ],
+    "catLabel": "Branding · Graphisme",
+    "year": "2026",
+    "tag": "Identité visuelle · Projet de groupe",
+    "summary": "Une identité chaleureuse et reconnaissable pour l'association des commerçants du centre-ville de Lannion.",
+    "punchline": "Un cœur rouge pour <em>rassembler</em> commerçants, habitants et visiteurs.",
+    "specs": [
+      {
+        "label": "Cadre",
+        "value": "Projet universitaire — BUT MMI"
+      },
+      {
+        "label": "Client",
+        "value": "Association Lannion Cœur de Ville"
+      },
+      {
+        "label": "Type",
+        "value": "Projet collectif"
+      },
+      {
+        "label": "Domaines",
+        "value": "Branding · Graphisme · Identité visuelle · Direction artistique"
+      },
+      {
+        "label": "Année",
+        "value": "2026"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le contexte",
+        "text": "Lannion Cœur de Ville est une association qui regroupe les commerçants, artisans et acteurs du centre-ville de Lannion. Dans le cadre d'un projet universitaire, nous avons travaillé sur la refonte de son identité visuelle, pour une communication plus <em>moderne, dynamique, chaleureuse</em> et cohérente sur l'ensemble de ses supports."
+      },
+      {
+        "title": "La démarche",
+        "text": "Concevoir une identité reconnaissable, qui traduise la proximité entre les commerçants, les habitants et les visiteurs, tout en valorisant le dynamisme du centre-ville. Le travail ne s'arrête pas au logo : couleurs, typographies, pictogrammes, direction photographique et modèles de supports forment un univers complet, réuni dans une charte graphique."
+      },
+      {
+        "title": "Un projet de groupe",
+        "text": "Ce projet a été réalisé en groupe dans le cadre de notre formation. <em>Heol Studio</em> est le nom de l'agence fictive que nous avons créée pour ce projet universitaire : ce n'est pas une agence professionnelle. Les créations présentées sur cette page sont le travail collectif du groupe."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/projets/lcv/cover.jpg"
+    },
+    "gallery": [],
+    "stats": [],
+    "film": null,
+    "brand": {
+      "fonts": "https://fonts.googleapis.com/css2?family=Lilita+One&family=National+Park:wght@400;600&family=Playfair+Display:wght@400;600&display=swap",
+      "pdf": "files/charte-graphique-lannion-coeur-de-ville.pdf",
+      "pdfSize": "4,9 Mo"
+    }
+  },
+  {
+    "slug": "paysage-cotier",
+    "title": "Paysage côtier",
+    "cats": [
+      "3d"
+    ],
+    "year": "2026",
+    "tag": "Texture & Rendu · Blender",
+    "summary": "La lumière d'un coucher de soleil. Travail sur le shading.",
+    "punchline": "La lumière d'un <em>coucher de soleil</em>.<br>Travail sur le shading.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Modélisation · Éclairage · Post-prod"
+      },
+      {
+        "label": "Durée",
+        "value": "1 mois"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender · DaVinci Resolve"
+      },
+      {
+        "label": "Année",
+        "value": "2026"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Une scène 3D contemplative construite autour de la lumière, de l'atmosphère et d'un paysage naturel. Un lac entouré de montagnes et de végétation, avec l'ambition d'une lumière douce proche d'un coucher de soleil."
+      },
+      {
+        "title": "L'Approche Technique",
+        "text": "De la géométrie brute au rendu final — chaque étape du processus de création révèle la construction de la scène. Le terrain, les rochers, l'eau et la végétation ont été <strong>assemblés</strong> progressivement avant l'ajout de l'éclairage et de la post-production colorimétrique sur <em>DaVinci Resolve</em>."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Un workflow complet de la modélisation à l'étalonnage : Blender pour la 3D, DaVinci Resolve pour les couleurs et les contrastes. Le résultat : un rendu cinématographique avec une chaleur dorée de <em>coucher de soleil</em>."
+      }
+    ],
+    "hero": {
+      "type": "loop",
+      "src": "videos/opt/awf-animation-2a2-lecalvez-lucas-paysage-blender.mp4",
+      "poster": "videos/opt/awf-animation-2a2-lecalvez-lucas-paysage-blender.jpg",
+      "sound": true
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "src": "img/opt/0116.jpg",
+        "caption": "Vue d'ensemble · Scène naturelle Blender"
+      },
+      {
+        "type": "loop",
+        "src": "videos/opt/wireframe-viewport-render.mp4",
+        "poster": "videos/opt/wireframe-viewport-render.jpg",
+        "caption": "Wireframe → Viewport → Rendu Final · Processus complet"
+      },
+      {
+        "type": "image",
+        "src": "img/opt/0001.jpg"
+      },
+      {
+        "type": "image",
+        "src": "img/opt/paysage-viewport-solid.jpg",
+        "caption": "Vue solide dans Blender"
+      }
+    ],
+    "stats": [
+      {
+        "value": "3 étapes",
+        "label": "Wireframe · Solid · Rendu"
+      },
+      {
+        "value": "2 logiciels",
+        "label": "Blender & DaVinci Resolve"
+      }
+    ],
+    "award": "Meilleure animation — À l'West Fest, IUT de Lannion"
+  },
+  {
+    "slug": "interview-coeur-de-ville",
+    "title": "Interview Lannion Cœur de Ville",
+    "cats": [
+      "video"
+    ],
+    "year": "2025",
+    "tag": "Montage Vidéo · Production",
+    "summary": "Donner la parole à ceux qui font vivre une ville.",
+    "punchline": "Donner la parole<br>à ceux qui font <em>vivre une ville</em>.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Montage Vidéo"
+      },
+      {
+        "label": "Durée",
+        "value": "1 Semestre"
+      },
+      {
+        "label": "Outils",
+        "value": "Caméra · Logiciel de montage"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Brief",
+        "text": "Réalisée pour l'association Lannion Cœur de Ville, cette vidéo valorise les actions de l'association à travers une interview de sa présidente. L'enjeu : produire un rendu professionnel avec les compétences acquises en audiovisuel."
+      },
+      {
+        "title": "Mon Rôle",
+        "text": "Travail mené en groupe de quatre personnes. En tant que <em>monteur</em>, j'étais chargé de l'assemblage des prises de vue, des transitions et de l'intégration de la bande sonore pour assurer la cohérence et la fluidité de la vidéo."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Une vidéo professionnelle qui renforce les compétences en <em>montage</em>, organisation du récit audiovisuel et travail collaboratif. Un format qui valorise l'action associative locale."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/miniature-itw.jpg"
+    },
+    "gallery": [],
+    "stats": [
+      {
+        "value": "4 pers.",
+        "label": "En équipe"
+      },
+      {
+        "value": "100 %",
+        "label": "Montage réalisé seul"
+      }
+    ],
+    "film": null
+  },
+  {
+    "slug": "a-l-west-fest",
+    "title": "Affiche À l'West Fest",
+    "cats": [
+      "graphisme"
+    ],
+    "year": "2025",
+    "tag": "Affiche · Identité événementielle",
+    "summary": "Affiche du festival de l'IUT de Lannion, inspirée de l'univers rétro du jeu vidéo.",
+    "punchline": null,
+    "specs": [
+      {
+        "label": "Outils",
+        "value": "Affinity Suite"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      },
+      {
+        "label": "Format",
+        "value": "A3 / Digital"
+      },
+      {
+        "label": "Client",
+        "value": "IUT Lannion"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Projet",
+        "text": "Concevoir une affiche pour le festival À l'West Fest de l'IUT de Lannion. Le défi était de créer un visuel dynamique et impactant, inspiré de l'univers rétro des jeux vidéo, tout en assurant une lisibilité parfaite des informations du festival."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/affiche-alwestfest.jpg",
+      "portrait": true
+    },
+    "gallery": [],
+    "stats": []
+  },
+  {
+    "slug": "court-metrage",
+    "title": "Court métrage",
+    "cats": [
+      "video"
+    ],
+    "year": "2025",
+    "tag": "Réalisation · Production Audiovisuelle",
+    "summary": "De l'écriture au montage. Une histoire racontée à cinq.",
+    "punchline": "De l'écriture <em>au montage</em>.<br>Une histoire racontée à cinq.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Cadrage & Montage"
+      },
+      {
+        "label": "Durée",
+        "value": "1 Semestre (SAÉ 104)"
+      },
+      {
+        "label": "Outils",
+        "value": "Caméra · Logiciel de montage"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Projet",
+        "text": "Dans le cadre de la SAÉ 104, participation à la réalisation d'un court métrage en groupe de cinq. L'équipe a conçu le scénario, le synopsis et le story-board avant le tournage — une expérience complète de A à Z."
+      },
+      {
+        "title": "Mon Rôle",
+        "text": "Mon rôle principal était <em>cadreur et monteur</em>. J'ai réalisé l'intégralité du montage en mobilisant les compétences acquises : rythme, découpage des plans, cohérence narrative et gestion du son."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Un court métrage finalisé — une progression concrète sur le cadrage, l'écriture et le montage. Un projet qui reflète la rigueur de la <em>production audiovisuelle</em>."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/court-metrage.jpg"
+    },
+    "gallery": [],
+    "stats": [
+      {
+        "value": "5 pers.",
+        "label": "En équipe"
+      },
+      {
+        "value": "100 %",
+        "label": "Montage réalisé seul"
+      }
+    ],
+    "film": null
+  },
+  {
+    "slug": "demmain",
+    "title": "deMMaIn",
+    "cats": [
+      "video"
+    ],
+    "year": "2025",
+    "tag": "Documentaire · ESS",
+    "summary": "L'économie solidaire, racontée avec des voix.",
+    "punchline": "L'économie solidaire,<br><em>racontée avec des voix.</em>",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Réalisation Documentaire"
+      },
+      {
+        "label": "Durée",
+        "value": "1 Semestre"
+      },
+      {
+        "label": "Outils",
+        "value": "Caméra · Montage vidéo"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Projet",
+        "text": "Un film documentaire pour mettre en lumière le rôle d'associations locales engagées dans l'économie sociale et solidaire et leur contribution aux <em>Objectifs de Développement Durable</em> (ODD)."
+      },
+      {
+        "title": "Les Témoins",
+        "text": "Le projet s'appuie sur les témoignages de deux intervenantes : <em>Alexandra Le Calvez</em>, chargée de mission au pôle ESS du Pays de Brocéliande, et <em>Armelle Le Bayon</em>, chargée de communication de Lannion Cœur de Ville."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "À travers leurs discours, le film met en évidence l'impact des initiatives locales sur les inégalités, la dynamisation des centres-villes et la cohésion sociale — un documentaire engagé et humain."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/miniature-demmain.jpg"
+    },
+    "gallery": [],
+    "stats": [
+      {
+        "value": "2 voix",
+        "label": "Intervenantes"
+      },
+      {
+        "value": "3 ODD",
+        "label": "Abordés"
+      }
+    ],
+    "film": null
+  },
+  {
+    "slug": "ocean-arctique",
+    "title": "Océan Arctique",
+    "cats": [
+      "3d"
+    ],
+    "year": "2025",
+    "tag": "Environnement 3D · Blender",
+    "summary": "Recréer le silence glaciaire. Avec des pixels.",
+    "punchline": "Recréer le <em>silence</em> glaciaire.<br>Avec des pixels.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Modélisation · Lighting · Shading"
+      },
+      {
+        "label": "Durée",
+        "value": "3 jours"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Un navire progressant au cœur d'un paysage glacé. Des blocs de glace sculptés, une ambiance froide et mystérieuse. Reproduire un paysage arctique crédible, c'est se confronter à la complexité de la lumière polaire et du shader de l'eau."
+      },
+      {
+        "title": "L'Approche Technique",
+        "text": "Le projet m'a permis de travailler la modélisation et la sculpture des blocs de glace, ainsi que le shader de l'eau pour obtenir des reflets précis et des ondulations réalistes. Une attention particulière a été portée à l'éclairage et à l'ambiance générale."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "L'accent sur le shading des icebergs et l'éclairage accentue la profondeur et le relief. Ce projet combine modélisation, shaders et éclairage pour un rendu immersif et cohérent."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/glaciervfv2.jpg"
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "src": "img/opt/glaciervfv2-viewport.jpg",
+        "caption": "Détail matériaux · Shader glace & eau"
+      }
+    ],
+    "stats": [
+      {
+        "value": "30 min",
+        "label": "Rendu Cycles"
+      },
+      {
+        "value": "1 HDRI",
+        "label": "Ciel brumeux"
+      }
+    ]
+  },
+  {
+    "slug": "urbanball",
+    "title": "UrbanBall",
+    "cats": [
+      "3d",
+      "web"
+    ],
+    "year": "2025",
+    "tag": "Direction Web · 3D · Article",
+    "summary": "Le sport en 2050. Imaginé, modélisé, raconté.",
+    "punchline": "Le sport en <em>2050</em>.<br>Imaginé, modélisé, raconté.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "3D · Rédaction · WordPress"
+      },
+      {
+        "label": "Durée",
+        "value": "1 Semestre"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender · Mixamo · WordPress"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Par binôme, nous avons imaginé l'IUT de Lannion en 2050 en traitant le thème du sport. L'UrbanBall — un sport hybride du futur — a été inventé de A à Z, avec ses règles, son terrain et ses joueurs."
+      },
+      {
+        "title": "L'Approche",
+        "text": "L'article adopte une structure hybride entre récit et contenu informatif. La vidéo réalisée sur <em>Blender</em> permet de visualiser les règles et le terrain. L'animation des personnages a été réalisée avec <em>Mixamo</em>."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Un article publié sur WordPress, accompagné d'une vidéo 3D immersive qui donne vie au sport du futur. Ce projet mêle créativité, narration et maîtrise technique sur plusieurs outils."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/miniature-urbanball.jpg"
+    },
+    "gallery": [],
+    "stats": [
+      {
+        "value": "2 pers.",
+        "label": "En binôme"
+      },
+      {
+        "value": "3 médiums",
+        "label": "3D · Texte · Web"
+      }
+    ]
+  },
+  {
+    "slug": "interieur-abandonne",
+    "title": "Intérieur abandonné",
+    "cats": [
+      "3d"
+    ],
+    "year": "2025",
+    "tag": "Rendu Archi · Blender",
+    "summary": "Quand la nature reprend ses droits. Un lieu. Une histoire silencieuse.",
+    "punchline": "Quand la nature <em>reprend ses droits</em>.<br>Un lieu. Une histoire silencieuse.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Modélisation · Shading · Lighting"
+      },
+      {
+        "label": "Durée",
+        "value": "2 Semaines"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Un intérieur abandonné progressivement repris par la nature. Des objets — un tonneau, une guitare — apportent une dimension narrative en suggérant une présence passée. La végétation organique crée un sentiment de temps suspendu."
+      },
+      {
+        "title": "L'Approche Technique",
+        "text": "Le travail s'est concentré sur l'éclairage naturel entrant par les fenêtres brisées, les textures usées des murs et du sol, ainsi que la végétation à l'aide de <em>systèmes de particules</em>. Le cadrage guide le regard vers les zones éclairées."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Un rendu présenté de manière éditoriale. Ce projet a permis de développer des compétences avancées en <em>shading</em>, éclairage et composition naturaliste."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/opt/int-vf.jpg"
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "src": "img/opt/int-vf-viewport.jpg",
+        "caption": "Détail particules · Végétation organique"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 sources",
+        "label": "D'éclairage naturel"
+      }
+    ]
+  },
+  {
+    "slug": "diorama",
+    "title": "Diorama",
+    "cats": [
+      "3d"
+    ],
+    "year": "2025",
+    "tag": "Minimalisme 3D · Animation",
+    "summary": "Un phare englouti. La vie sous toutes ses formes.",
+    "punchline": "Un phare <em>englouti</em>.<br>La vie sous toutes ses formes.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Modélisation · Rigging · Animation"
+      },
+      {
+        "label": "Durée",
+        "value": "3 Semaines"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Un phare immergé, comme si l'océan avait progressivement submergé le paysage. Tous les éléments ont été modélisés pour créer un univers cohérent, avec des poissons riggés et animés qui apportent de la vie à la scène."
+      },
+      {
+        "title": "L'Approche Technique",
+        "text": "L'océan a été conçu avec un travail poussé sur la transparence, la profondeur et la diffusion. L'éclairage combine sources internes et externes, avec une <em>animation de la lumière du phare</em> qui pulse dans le fond marin."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Une animation complète qui explore le shading volumétrique et le rigging dans une approche stylisée et poétique — un <em>écosystème miniature</em> qui respire."
+      }
+    ],
+    "hero": {
+      "type": "loop",
+      "src": "videos/opt/diorama-2a2-lecalvez-lucas.mp4",
+      "poster": "videos/opt/diorama-2a2-lecalvez-lucas.jpg"
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "src": "img/opt/miniature-diorama.jpg",
+        "caption": "Vue d'ensemble · Scène sous-marine stylisée"
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 poissons",
+        "label": "Riggés et animés"
+      }
+    ]
+  },
+  {
+    "slug": "ile-flottante",
+    "title": "Île déserte",
+    "cats": [
+      "3d"
+    ],
+    "year": "2025",
+    "tag": "Concept Art · Animation Low-Poly",
+    "summary": "Low-poly Stylisé. La simplicité comme langage.",
+    "punchline": "Low-poly <em>Stylisé</em>.<br>La simplicité comme langage.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Modélisation · Lighting"
+      },
+      {
+        "label": "Durée",
+        "value": "3 Jours"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Une île tropicale stylisée en low-poly animée, avec végétation, eau, nuages. Chaque élément naturel coexiste dans une esthétique intentionnellement simplifiée mais expressive."
+      },
+      {
+        "title": "L'Approche Technique",
+        "text": "Les matériaux et l'éclairage ont été travaillés pour maintenir une esthétique cohérente. La caméra effectue un mouvement contemplatif qui révèle progressivement l'île, mise en scène <em>minimaliste mais efficace</em>."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Une animation qui prouve qu'un style graphique simple peut être riche en émotion — exploration de l'animation de caméra et de la <em>composition stylisée</em>."
+      }
+    ],
+    "hero": {
+      "type": "loop",
+      "src": "videos/opt/ilevf.mp4",
+      "poster": "videos/opt/ilevf.jpg"
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "src": "img/opt/ilevf.jpg",
+        "caption": "Vue d'ensemble · Style low-poly assumé"
+      },
+      {
+        "type": "image",
+        "src": "img/opt/ileviewport.jpg",
+        "caption": "Animation caméra · Mouvement contemplatif"
+      }
+    ],
+    "stats": []
+  },
+  {
+    "slug": "concept-iphone",
+    "title": "Concept iPhone",
+    "cats": [
+      "3d"
+    ],
+    "year": "2025",
+    "tag": "Design Produit · Animation 3D",
+    "summary": "La précision Apple. Recréée pixel par pixel dans Blender.",
+    "punchline": "La <em>précision Apple</em>.<br>Recréée pixel par pixel dans Blender.",
+    "specs": [
+      {
+        "label": "Rôle",
+        "value": "Modélisation · Animation · Shading"
+      },
+      {
+        "label": "Durée",
+        "value": "2 Semaines"
+      },
+      {
+        "label": "Outils",
+        "value": "Blender"
+      },
+      {
+        "label": "Année",
+        "value": "2025"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le Concept",
+        "text": "Une animation produit inspirée des présentations Apple, avec un travail précis sur les matériaux, les reflets et l'éclairage studio. L'enjeu : capturer la précision du verre d'écran et du châssis métal de manière convaincante."
+      },
+      {
+        "title": "L'Approche Technique",
+        "text": "L'éclairage de type studio a été réalisé avec des lumières Area pour des reflets doux et maîtrisés. La caméra effectue un mouvement fluide autour du modèle pour mettre en valeur son design sous tous les angles."
+      },
+      {
+        "title": "Le Résultat",
+        "text": "Ce projet m'a permis de développer mes compétences en éclairage, <em>animation de caméra</em>, shading et composition, avec l'objectif d'obtenir un rendu propre, moderne et cohérent."
+      }
+    ],
+    "hero": {
+      "type": "loop",
+      "src": "videos/opt/iphone.mp4",
+      "poster": "videos/opt/iphone.jpg"
+    },
+    "gallery": [
+      {
+        "type": "image",
+        "src": "img/opt/iphone.jpg",
+        "caption": "Vue d'ensemble · Setup studio minimaliste"
+      }
+    ],
+    "stats": [
+      {
+        "value": "3 lights",
+        "label": "Area, setup studio"
+      },
+      {
+        "value": "360°",
+        "label": "Tour caméra"
+      }
+    ]
+  }
+]

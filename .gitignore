@@ -1,0 +1,26 @@
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Outils locaux (Claude Code, worktrees, audits, prototypes)
+.claude/
+.impeccable/
+prototypes/
+
+# Dépendances et journaux
+node_modules/
+*.log
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Images de référence générées par IA : jamais versionnées ni publiées.
+# Retirer ces deux lignes quand les vraies photos du shooting les remplacent (voir img/photos/README.md).
+img/photos/hero-portrait.png
+img/photos/parcours-action.jpg
