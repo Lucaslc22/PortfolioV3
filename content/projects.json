@@ -316,7 +316,235 @@
       "pdf": "files/charte-graphique-lannion-coeur-de-ville.pdf",
       "pdfSize": "4,9 Mo"
     },
-    "featureImg": "img/projets/lcv/selection.jpg"
+    "featureImg": "img/projets/lcv/selection.jpg",
+    "related": {
+      "slug": "lannion-coeur-de-ville-site",
+      "text": "Découvrir la déclinaison de cette identité visuelle à travers la conception du site internet."
+    }
+  },
+  {
+    "slug": "lannion-coeur-de-ville-site",
+    "title": "Lannion Cœur de Ville",
+    "titleSub": "Conception UX/UI d'un site internet",
+    "cats": [
+      "web"
+    ],
+    "catLabel": "UX/UI · Webdesign",
+    "year": "2026",
+    "tag": "Maquettes haute fidélité · Projet de groupe",
+    "summary": "Conception et maquettage d'une plateforme digitale dédiée aux commerçants du centre-ville de Lannion.",
+    "punchline": "Le centre-ville de Lannion,<br><em>commerce par commerce</em>, en ligne.",
+    "specs": [
+      {
+        "label": "Cadre",
+        "value": "Projet universitaire — BUT MMI"
+      },
+      {
+        "label": "Client",
+        "value": "Association Lannion Cœur de Ville"
+      },
+      {
+        "label": "Type",
+        "value": "Projet collectif"
+      },
+      {
+        "label": "Livrables",
+        "value": "11 maquettes haute fidélité · Figma"
+      },
+      {
+        "label": "Année",
+        "value": "2026"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Le contexte",
+        "text": "Dans le cadre du projet universitaire Lannion Cœur de Ville, nous avons renouvelé l'identité visuelle de l'association, qui rassemble les commerçants, artisans et acteurs du centre-ville. Nous avons ensuite conçu son futur site internet, pour <em>moderniser sa présence digitale</em> et valoriser les commerces de Lannion."
+      },
+      {
+        "title": "La problématique",
+        "text": "Comment donner aux habitants et aux visiteurs un accès simple aux commerces, aux événements, aux services et aux offres du centre-ville, tout en présentant l'association, en encourageant les commerçants à la rejoindre et en leur permettant de <em>gérer eux-mêmes</em> les informations de leur établissement ?"
+      },
+      {
+        "title": "Un projet de groupe",
+        "text": "Ces maquettes ont été conçues en groupe dans le cadre de notre formation : elles présentent le travail collectif de l'équipe. Elles déclinent la nouvelle identité visuelle sur une interface web cohérente, de la page d'accueil à l'espace commerçant."
+      }
+    ],
+    "hero": {
+      "type": "image",
+      "src": "img/projets/lcv-web/cover.jpg"
+    },
+    "gallery": [],
+    "stats": [],
+    "film": null,
+    "related": {
+      "slug": "lannion-coeur-de-ville-identite",
+      "text": "Découvrir également le travail de rebranding de Lannion Cœur de Ville."
+    },
+    "ux": {
+      "status": "Le site est en cours de développement et n'est pas encore accessible publiquement. Cette page présente le travail de conception : les 11 maquettes haute fidélité réalisées sur Figma.",
+      "objectives": [
+        "Moderniser la présence digitale de l'association",
+        "Valoriser les commerces du centre-ville",
+        "Faciliter la découverte des établissements",
+        "Centraliser événements, services et offres",
+        "Présenter l'association et ses missions",
+        "Encourager les commerçants à adhérer",
+        "Permettre aux commerçants de gérer leur fiche",
+        "Décliner la nouvelle identité sur le web"
+      ],
+      "skills": [
+        "UX design",
+        "UI design",
+        "Webdesign",
+        "Maquettage haute fidélité",
+        "Architecture de l'information",
+        "Conception de parcours utilisateurs",
+        "Déclinaison d'une identité visuelle",
+        "Travail en équipe"
+      ],
+      "da": [
+        {
+          "t": "Palette",
+          "x": "Le rouge de la charte porte les titres, les boutons et les accents ; le rose poudré rythme les sections et le pied de page ; le noir et le blanc assurent la lecture."
+        },
+        {
+          "t": "Typographie",
+          "x": "Lilita One en capitales pour les titres de page (« Nos commerçants », « Se connecter »), Playfair Display en rouge pour les accroches et les noms de commerces, une linéale sobre pour les textes courants."
+        },
+        {
+          "t": "Hiérarchie de l'information",
+          "x": "Chaque page suit le même ordre : navigation, titre ou photo d'ouverture, contenus en blocs aérés, puis le bandeau « Nous rejoindre » et le pied de page."
+        },
+        {
+          "t": "Composants d'interface",
+          "x": "Cartes de commerces avec photo, catégorie, adresse et badge Ouvert / Fermé ; filtres « Filtrer » et « Trier par » ; cartes d'événements ; tableaux d'horaires ; pictogrammes en pastilles rouges."
+        },
+        {
+          "t": "Boutons et appels à l'action",
+          "x": "Boutons rouges arrondis, souvent avec une icône : « Découvrir nos commerçants », « Voir tous nos événements », « Je deviens adhérent ». « S'engager à nos côtés » reste visible dans la navigation de chaque page."
+        },
+        {
+          "t": "Photographie",
+          "x": "Des photos du centre-ville, des vitrines et des commerçants ouvrent les pages et illustrent les cartes, dans l'esprit de la direction photographique de la charte."
+        },
+        {
+          "t": "Cohérence entre les pages",
+          "x": "Navigation, bandeau d'adhésion et pied de page sont identiques sur les 11 maquettes : on retrouve ses repères d'une page à l'autre."
+        }
+      ],
+      "groups": [
+        {
+          "id": "visiteurs",
+          "title": "Le parcours<br>des visiteurs",
+          "eyebrow": "Grand public",
+          "lead": "Habitants et visiteurs doivent trouver vite un commerce, une adresse, un horaire ou une date. Ces cinq interfaces partent de la recherche et mènent jusqu'à la fiche d'un établissement.",
+          "pages": [
+            {
+              "slug": "accueil",
+              "title": "Page d'accueil",
+              "w": 2160,
+              "h": 8072,
+              "text": "Une grande photo du centre-ville et une barre de recherche (« Recherchez un commerce, une marque, un événement… »), puis les catégories de commerces, l'agenda et les services pratiques."
+            },
+            {
+              "slug": "commercants",
+              "title": "Annuaire des commerçants",
+              "w": 2160,
+              "h": 3951,
+              "text": "Toutes les boutiques en cartes, avec leur catégorie, leur adresse et l'indication Ouvert ou Fermé, des filtres et un tri."
+            },
+            {
+              "slug": "commercant",
+              "title": "Fiche d'un commerçant",
+              "w": 2160,
+              "h": 3171,
+              "text": "La fiche d'un établissement : photo, présentation, horaires de la semaine, coordonnées, parking conseillé et services proposés (commandes en ligne, tickets restaurant, bons cadeaux)."
+            },
+            {
+              "slug": "evenements",
+              "title": "Événements",
+              "w": 2160,
+              "h": 6311,
+              "text": "Rock en ville, la grande tombola de Noël, la braderie d'hiver : chaque événement a sa photo, son texte et ses repères (gratuit, musical, convivial)."
+            },
+            {
+              "slug": "services",
+              "title": "Services et offres",
+              "w": 2160,
+              "h": 4835,
+              "text": "Se déplacer, se stationner, profiter des offres et des chèques cadeaux : les informations pratiques du centre-ville réunies sur une page."
+            }
+          ]
+        },
+        {
+          "id": "association",
+          "title": "L'association<br>et l'adhésion",
+          "eyebrow": "Pages institutionnelles",
+          "lead": "Ces pages donnent un visage à l'association et transforment l'intérêt des commerçants en adhésion : on comprend qui agit, pourquoi rejoindre le réseau et comment le faire.",
+          "pages": [
+            {
+              "slug": "association",
+              "title": "L'association",
+              "w": 2160,
+              "h": 8438,
+              "text": "Qui sommes-nous, la mission en trois mots (Fédérer, Animer, Promouvoir), l'équipe et les adhérents."
+            },
+            {
+              "slug": "rejoindre",
+              "title": "Nous rejoindre",
+              "w": 2160,
+              "h": 4434,
+              "text": "Pourquoi adhérer, la demande d'adhésion, le bulletin à télécharger, le règlement et les derniers adhérents."
+            },
+            {
+              "slug": "partenaires",
+              "title": "Partenaires",
+              "w": 2160,
+              "h": 2357,
+              "text": "Les partenaires de l'association et un bouton « Devenir partenaire »."
+            },
+            {
+              "slug": "contact",
+              "title": "Contact",
+              "w": 2160,
+              "h": 3215,
+              "text": "Un formulaire de contact, les réseaux sociaux et le téléphone de l'association (masqué sur ce portfolio)."
+            }
+          ]
+        },
+        {
+          "id": "espace",
+          "title": "L'espace<br>commerçant",
+          "eyebrow": "Gestion des informations",
+          "lead": "Nous n'avons pas conçu qu'un site vitrine : chaque commerçant adhérent dispose d'un espace pour tenir à jour sa propre fiche, sans passer par l'association.",
+          "pages": [
+            {
+              "slug": "connexion",
+              "title": "Connexion",
+              "w": 2160,
+              "h": 2600,
+              "text": "Une connexion simple, par e-mail ou téléphone et mot de passe."
+            },
+            {
+              "slug": "compte",
+              "title": "Espace compte commerçant",
+              "w": 2160,
+              "h": 7371,
+              "text": "L'espace compte réunit tout ce que le commerçant peut modifier lui-même.",
+              "features": [
+                "Ses photos : « Téléchargez vos images »",
+                "Ses coordonnées : site internet, adresse, réseaux sociaux, téléphone, parking conseillé",
+                "Ses horaires d'ouverture, avec un bouton « Modifier horaires »",
+                "Ses fermetures exceptionnelles, par sélection de dates",
+                "Son type de commerce et ses descriptions courte et longue",
+                "Les informations mises en avant : commandes en ligne, bons cadeaux, tickets restaurant…"
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "slug": "paysage-cotier",
@@ -457,7 +685,14 @@
         "label": "Montage réalisé seul"
       }
     ],
-    "film": null
+    "film": {
+      "type": "file",
+      "src": "videos/opt/interview-lannion-coeur-de-ville.mp4",
+      "poster": "img/opt/miniature-itw.jpg",
+      "title": "Interview Lannion Cœur de Ville",
+      "duration": "1 min 56",
+      "caption": "Interview Lannion Cœur de Ville · 1 min 56 · vidéo hébergée sur ce portfolio"
+    }
   },
   {
     "slug": "a-l-west-fest",
@@ -500,65 +735,6 @@
     },
     "gallery": [],
     "stats": []
-  },
-  {
-    "slug": "court-metrage",
-    "title": "Court métrage",
-    "cats": [
-      "video"
-    ],
-    "year": "2025",
-    "tag": "Réalisation · Production Audiovisuelle",
-    "summary": "De l'écriture au montage. Une histoire racontée à cinq.",
-    "punchline": "De l'écriture <em>au montage</em>.<br>Une histoire racontée à cinq.",
-    "specs": [
-      {
-        "label": "Rôle",
-        "value": "Cadrage & Montage"
-      },
-      {
-        "label": "Durée",
-        "value": "1 Semestre (SAÉ 104)"
-      },
-      {
-        "label": "Outils",
-        "value": "Caméra · Logiciel de montage"
-      },
-      {
-        "label": "Année",
-        "value": "2025"
-      }
-    ],
-    "chapters": [
-      {
-        "title": "Le Projet",
-        "text": "Dans le cadre de la SAÉ 104, participation à la réalisation d'un court métrage en groupe de cinq. L'équipe a conçu le scénario, le synopsis et le story-board avant le tournage — une expérience complète de A à Z."
-      },
-      {
-        "title": "Mon Rôle",
-        "text": "Mon rôle principal était <em>cadreur et monteur</em>. J'ai réalisé l'intégralité du montage en mobilisant les compétences acquises : rythme, découpage des plans, cohérence narrative et gestion du son."
-      },
-      {
-        "title": "Le Résultat",
-        "text": "Un court métrage finalisé — une progression concrète sur le cadrage, l'écriture et le montage. Un projet qui reflète la rigueur de la <em>production audiovisuelle</em>."
-      }
-    ],
-    "hero": {
-      "type": "image",
-      "src": "img/opt/court-metrage.jpg"
-    },
-    "gallery": [],
-    "stats": [
-      {
-        "value": "5 pers.",
-        "label": "En équipe"
-      },
-      {
-        "value": "100 %",
-        "label": "Montage réalisé seul"
-      }
-    ],
-    "film": null
   },
   {
     "slug": "demmain",
@@ -617,7 +793,13 @@
         "label": "Abordés"
       }
     ],
-    "film": null
+    "film": {
+      "type": "youtube",
+      "id": "jIfyu5Q7QOA",
+      "title": "deMMaIn — S'engager pour le territoire",
+      "thumb": "img/opt/miniature-demmain.jpg",
+      "caption": "deMMaIn · « S'engager pour le territoire : des actrices qui font vivre le lien local » · chaîne MMI Lannion"
+    }
   },
   {
     "slug": "ocean-arctique",
@@ -740,7 +922,43 @@
         "value": "3 médiums",
         "label": "3D · Texte · Web"
       }
-    ]
+    ],
+    "film": {
+      "type": "youtube",
+      "id": "1ftPm0esnT4",
+      "title": "UrbanBall — présentation des règles en 3D",
+      "thumb": "img/projets/urbanball/yt.jpg",
+      "caption": "Vidéo 3D · Les règles et le terrain de l'UrbanBall · Blender et Mixamo"
+    },
+    "duo": {
+      "eyebrow": "Deux supports complémentaires",
+      "title": "Écrire<br>et montrer",
+      "lead": "Le projet associe deux réalisations : un article qui raconte et explique l'UrbanBall, et une vidéo 3D qui rend ses règles visibles. Le texte installe l'univers de 2050 ; l'image fait comprendre le jeu.",
+      "items": [
+        {
+          "kicker": "Rédaction de contenus",
+          "title": "L'article",
+          "text": "Publié sur le blog WordPress du projet, l'article adopte une structure hybride entre récit et contenu informatif pour présenter ce sport du futur, son terrain et ses joueurs.",
+          "note": "« UrbanBall, l'avenir du sport en 2050 » · fuTUrIA · 15 décembre 2025",
+          "link": {
+            "href": "https://futuria2050.wordpress.com/2025/12/15/urbanball-lavenir-du-sport-en-2050/",
+            "label": "Lire l'article",
+            "external": true
+          }
+        },
+        {
+          "kicker": "Production audiovisuelle 3D",
+          "title": "La vidéo pédagogique",
+          "text": "Réalisée sur Blender, avec des personnages animés grâce à Mixamo, la vidéo montre les règles et le terrain en mouvement : ce que l'article décrit, le visiteur le voit.",
+          "note": "Vidéo intégrée en haut de page, également publiée sur YouTube",
+          "link": {
+            "href": "#video",
+            "label": "Voir la vidéo",
+            "external": false
+          }
+        }
+      ]
+    }
   },
   {
     "slug": "interieur-abandonne",

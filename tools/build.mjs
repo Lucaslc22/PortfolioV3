@@ -435,6 +435,179 @@ function brandStudy(p, prefix) {
     </div>`;
 }
 
+// ---------- Module « film » : la vidéo du projet, lue directement dans la page ----------
+// YouTube : façade (miniature locale), rien n'est chargé depuis YouTube avant le clic (youtube-nocookie).
+// Fichier : <video> hébergée avec le portfolio, chargée seulement au lancement (preload="none").
+function film(p, prefix) {
+  const f = p.film;
+  const watch = `https://www.youtube.com/watch?v=${f.id}`;
+  if (f.type === 'youtube') return `<div class="film" id="video" data-film>
+        <div class="yt" data-yt>
+          <a class="yt__facade" href="${watch}" target="_blank" rel="noopener" data-yt-play data-id="${f.id}" data-title="${esc(f.title)}">
+            ${img(f.thumb, '', { prefix, lazy: false, sizes: '(min-width: 1360px) 1300px, 100vw' })}
+            <span class="yt__play"><span class="yt__icon" aria-hidden="true"></span><span class="yt__label">Lire la vidéo<span class="sr"> : ${esc(f.title)} (lecteur YouTube)</span></span></span>
+          </a>
+        </div>
+        <p class="film__meta"><span>${esc(f.caption)}</span><a class="link-light" href="${watch}" target="_blank" rel="noopener">Regarder sur YouTube <span class="sr">(nouvel onglet)</span>↗</a></p>
+      </div>`;
+  const s = jpegSize(f.poster) || { w: 1920, h: 1080 };
+  return `<div class="film" id="video">
+        <video class="film__video" controls preload="none" playsinline poster="${prefix}${f.poster}" width="${s.w}" height="${s.h}" aria-label="${esc(f.title)}">
+          <source src="${prefix}${f.src}" type="video/mp4">
+          <a class="link-light" href="${prefix}${f.src}">Télécharger la vidéo (MP4)</a>
+        </video>
+        <p class="film__meta"><span>${esc(f.caption)}</span></p>
+      </div>`;
+}
+
+// ---------- Module « duo » : deux réalisations complémentaires d'un même projet ----------
+function duo(p) {
+  const d = p.duo;
+  const items = d.items.map((it) => `<article class="duo__item">
+            <p class="duo__kicker">${esc(it.kicker)}</p>
+            <h3 class="duo__title">${esc(it.title)}</h3>
+            <p class="duo__text">${esc(it.text)}</p>
+            <p class="duo__note">${esc(it.note)}</p>
+            <a class="btn${it.link.external ? '' : ' btn--ghost'}" href="${it.link.href}"${it.link.external ? ' target="_blank" rel="noopener"' : ''}>${esc(it.link.label)}${it.link.external ? ' <span class="sr">(nouvel onglet)</span>↗' : ' ↑'}</a>
+          </article>`).join('\n          ');
+  return `<section class="duo wrap" aria-labelledby="duo-t">
+      <header class="bx-sec__head">
+        <p class="eyebrow"><span>${esc(d.eyebrow)}</span></p>
+        <h2 class="section__title" id="duo-t">${d.title}</h2>
+        <p class="bx-sec__lead">${esc(d.lead)}</p>
+      </header>
+      <div class="duo__grid">
+          ${items}
+      </div>
+    </section>`;
+}
+
+// ---------- Projet associé (les deux volets Lannion Cœur de Ville) ----------
+function related(p, prefix) {
+  const q = projects.find((x) => x.slug === p.related.slug);
+  if (!q) throw new Error(`Projet associé introuvable : ${p.related.slug}`);
+  return `<section class="related wrap" aria-label="Projet associé">
+      <a class="related__card" href="${q.slug}.html">
+        <span class="related__media">${img(q.featureImg || still(q.hero), '', { prefix, small: true, sizes: '(min-width: 860px) 40vw, 100vw' })}</span>
+        <span class="related__body">
+          <span class="eyebrow"><span>Projet associé</span><span>${esc(catText(q))}</span></span>
+          <span class="related__text">${esc(p.related.text)}</span>
+          <span class="related__title">${esc(q.title)}${q.titleSub ? ` — ${esc(q.titleSub)}` : ''} →</span>
+        </span>
+      </a>
+    </section>`;
+}
+
+// ---------- Étude de cas UX/UI : maquettes regroupées par parcours, visionneuse zoomable ----------
+const UXD = 'img/projets/lcv-web/';
+function uxStudy(p, prefix) {
+  const u = p.ux;
+  const all = u.groups.flatMap((g) => g.pages);
+  const idx = (slug) => all.findIndex((x) => x.slug === slug);
+  const shot = (pg, cls = '') => {
+    const h = Math.round(pg.h * 800 / pg.w);
+    return `<button class="ux-shot${cls}" type="button" data-charte-open="${idx(pg.slug)}" aria-label="Agrandir la maquette : ${esc(pg.title)}" style="--len:${(h / 560).toFixed(2)}">
+              <span class="ux-shot__bar" aria-hidden="true"></span>
+              <img src="${prefix}${UXD}${pg.slug}-800.webp" width="800" height="${h}" alt="Maquette ${esc(pg.title)} de Lannion Cœur de Ville" loading="lazy" decoding="async">
+              <span class="ux-shot__zoom" aria-hidden="true">Agrandir</span>
+            </button>`;
+  };
+  const card = (pg) => `<li class="ux-card${pg.features ? ' ux-card--wide' : ''}">
+            ${shot(pg)}
+            <div class="ux-card__body">
+              <h3 class="ux-card__title">${esc(pg.title)}</h3>
+              <p>${esc(pg.text)}</p>
+              ${pg.features ? `<ul class="ux-feat">${pg.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+            </div>
+          </li>`;
+  const groups = u.groups.map((g, k) => `<section class="bx-sec${k % 2 ? ' bx-sec--tint' : ''}" aria-labelledby="ux-${g.id}">
+        <div class="wrap">
+          <header class="bx-sec__head">
+            <p class="eyebrow"><span>${esc(g.eyebrow)}</span><span>${g.pages.length} maquette${g.pages.length > 1 ? 's' : ''}</span></p>
+            <h2 class="section__title" id="ux-${g.id}">${g.title}</h2>
+            <p class="bx-sec__lead">${esc(g.lead)}</p>
+          </header>
+          <ul class="ux-cards ux-cards--${g.pages.length}">
+          ${g.pages.map(card).join('\n          ')}
+          </ul>
+        </div>
+      </section>`).join('\n      ');
+  const strip = all.map((pg, k) => `<li class="bx-page">
+              <button type="button" data-charte-open="${k}" aria-label="Ouvrir la maquette ${k + 1} : ${esc(pg.title)}">
+                <img src="${prefix}${UXD}${pg.slug}-apercu.webp" width="800" height="560" alt="" loading="lazy" decoding="async">
+                <span class="bx-page__n">${pad(k + 1)} · ${esc(pg.title)}</span>
+              </button>
+            </li>`).join('\n            ');
+  const slides = all.map((pg, k) => `<li class="bx-slide" data-title="${esc(pg.title)}"><img data-src="${prefix}${UXD}${pg.slug}-1440.webp" data-full="${prefix}${UXD}${pg.slug}.webp" width="1440" height="${Math.round(pg.h * 1440 / pg.w)}" alt="Maquette complète ${k + 1} sur ${all.length} : ${esc(pg.title)}"></li>`).join('\n            ');
+
+  return `<div class="bx ux" id="conception">
+      <section class="bx-sec wrap" aria-labelledby="ux-objectifs">
+        <div class="ux-intro">
+          <div>
+            <p class="eyebrow"><span>Objectifs</span></p>
+            <h2 class="section__title" id="ux-objectifs">Ce que le site<br>devait permettre</h2>
+          </div>
+          <ul class="ux-goals">${u.objectives.map((o) => `<li>${esc(o)}</li>`).join('')}</ul>
+        </div>
+        <div class="ux-status" role="note">
+          <p class="ux-status__label"><span class="ux-status__dot" aria-hidden="true"></span>En cours de développement</p>
+          <p>${esc(u.status)}</p>
+        </div>
+        <ul class="ux-skills" aria-label="Compétences mobilisées">${u.skills.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      </section>
+
+      <section class="bx-sec bx-sec--tint" aria-labelledby="ux-da">
+        <div class="wrap">
+          <header class="bx-sec__head">
+            <p class="eyebrow"><span>Direction artistique</span></p>
+            <h2 class="section__title" id="ux-da">De la charte<br>à l'écran</h2>
+            <p class="bx-sec__lead">La nouvelle identité de Lannion Cœur de Ville est déclinée dans l'interface : mêmes couleurs, mêmes typographies, et des composants pensés pour le web.</p>
+          </header>
+          <div class="ux-da">
+            <ul class="ux-da__swatches" aria-label="Couleurs de la charte utilisées dans l'interface">
+              <li style="--c:#E73B3B">Rouge <span>#E73B3B</span></li><li style="--c:#FBD8D4">Rose poudré <span>#FBD8D4</span></li><li style="--c:#000">Noir <span>#000000</span></li><li style="--c:#fff">Blanc <span>#FFFFFF</span></li>
+            </ul>
+            <dl class="ux-da__list">
+              ${u.da.map((d) => `<div><dt>${esc(d.t)}</dt><dd>${esc(d.x)}</dd></div>`).join('\n              ')}
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      ${groups}
+
+      <section class="bx-charte" aria-labelledby="ux-galerie">
+        <div class="wrap">
+          <div class="bx-charte__head">
+            <div>
+              <p class="eyebrow eyebrow--night"><span>Galerie complète</span><span>${all.length} maquettes</span></p>
+              <h2 class="section__title" id="ux-galerie">Toutes<br>les pages</h2>
+              <p class="bx-charte__lead">Chaque maquette s'ouvre en entier : faites défiler la page, zoomez pour lire les détails et passez d'une interface à l'autre. Les coordonnées de l'association ont été masquées.</p>
+            </div>
+            <div class="bx-charte__actions">
+              <button class="btn btn--light" type="button" data-charte-open="0">Consulter les ${all.length} maquettes</button>
+            </div>
+          </div>
+          <ol class="bx-pages ux-pages" tabindex="0" aria-label="Les ${all.length} maquettes, défilement horizontal">
+            ${strip}
+          </ol>
+        </div>
+        <dialog class="bx-viewer bx-viewer--tall" data-charte aria-label="Maquettes du site Lannion Cœur de Ville">
+          <div class="bx-viewer__bar">
+            <p class="bx-viewer__count" aria-live="polite"><span data-charte-n>1</span> / ${all.length}<span class="bx-viewer__title" data-charte-t>${esc(all[0].title)}</span></p>
+            <button class="bx-viewer__zoom" type="button" data-charte-zoom aria-pressed="false">Zoom</button>
+            <button class="bx-viewer__close" type="button" data-charte-close>Fermer</button>
+          </div>
+          <ol class="bx-viewer__track" data-charte-track>
+            ${slides}
+          </ol>
+          <button class="bx-viewer__nav bx-viewer__nav--prev" type="button" data-charte-prev aria-label="Maquette précédente">←</button>
+          <button class="bx-viewer__nav bx-viewer__nav--next" type="button" data-charte-next aria-label="Maquette suivante">→</button>
+        </dialog>
+      </section>
+    </div>`;
+}
+
 // ---------- Page projet ----------
 function projectPage(p, i) {
   const prefix = '../';
@@ -485,9 +658,9 @@ function projectPage(p, i) {
       </div>
     </section>
 
-    ${p.brand ? brandStage(prefix) : `<section class="viewer" aria-label="${p.episodes ? 'Vidéos montées' : p.feed ? 'Publications Instagram' : 'Visuel principal'}">
+    ${p.brand ? brandStage(prefix) : `<section class="viewer" aria-label="${p.episodes ? 'Vidéos montées' : p.feed ? 'Publications Instagram' : p.film ? 'Vidéo du projet' : 'Visuel principal'}">
       <div class="wrap">
-        ${p.episodes ? episodes(p, prefix) : p.feed ? feed(p, prefix) : media(p.hero, p.title, prefix, { lazy: false, label: p.title, sizes: '(min-width: 1360px) 1300px, 100vw' })}
+        ${p.episodes ? episodes(p, prefix) : p.feed ? feed(p, prefix) : p.film ? film(p, prefix) : media(p.hero, p.title, prefix, { lazy: false, label: p.title, sizes: '(min-width: 1360px) 1300px, 100vw' })}
       </div>
     </section>`}
 
@@ -509,8 +682,11 @@ ${p.gallery.length ? `
       </div>
     </section>
 ` : ''}
+    ${p.duo ? duo(p) : ''}
     ${p.brand ? brandStudy(p, prefix) : ''}
+    ${p.ux ? uxStudy(p, prefix) : ''}
     ${stats}
+    ${p.related ? related(p, prefix) : ''}
 
     <nav class="pnav" aria-label="Autres projets">
       ${navItem(prev, '← Précédent')}

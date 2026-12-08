@@ -16,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFeed();
   initCopy();
   initCharte();
+  initFilms();
 });
 
 // Épisodes YouTube : rien n'est chargé depuis YouTube avant le clic (youtube-nocookie).
@@ -267,7 +268,29 @@ function initCopy() {
   }
 }
 
-// Charte graphique : visionneuse plein écran, une page à la fois (flèches, clavier, glissement au doigt).
+// Vidéo d'un projet (module « film ») : la façade est remplacée par le lecteur youtube-nocookie au clic.
+function initFilms() {
+  for (const root of document.querySelectorAll('[data-film]')) {
+    const box = root.querySelector('[data-yt]');
+    const facade = box && box.querySelector('[data-yt-play]');
+    if (!facade) continue;
+    facade.addEventListener('click', (e) => {
+      e.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${facade.dataset.id}?autoplay=1&rel=0&modestbranding=1`;
+      frame.title = `Lecteur YouTube : ${facade.dataset.title}`;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      facade.hidden = true;
+      box.append(frame);
+      frame.focus();
+    });
+  }
+}
+
+// Visionneuse plein écran (charte graphique, maquettes) : une page à la fois (flèches, clavier, glissement au doigt).
+// Variante « --tall » : chaque page défile verticalement ; « Zoom » l'affiche en taille réelle (image haute définition).
 function initCharte() {
   const dlg = document.querySelector('[data-charte]');
   if (!dlg || typeof dlg.showModal !== 'function') return;
@@ -284,7 +307,11 @@ function initCharte() {
     loaded = true;
     for (const im of track.querySelectorAll('img[data-src]')) { im.loading = 'lazy'; im.decoding = 'async'; im.src = im.dataset.src; }
   };
+  const zoom = dlg.querySelector('[data-charte-zoom]');
+  const full = (k) => { const im = slides[k].querySelector('img[data-full]'); if (im && im.src !== new URL(im.dataset.full, location.href).href) im.src = im.dataset.full; };
   const show = (k) => {
+    if (k !== current) slides[current].scrollTo?.(0, 0);
+    if (zoom && zoom.getAttribute('aria-pressed') === 'true') full(k);
     current = k;
     nOut.textContent = k + 1;
     tOut.textContent = slides[k].dataset.title;
@@ -312,6 +339,13 @@ function initCharte() {
   prev.addEventListener('click', () => go(current - 1));
   next.addEventListener('click', () => go(current + 1));
   dlg.querySelector('[data-charte-close]').addEventListener('click', () => dlg.close());
+  zoom?.addEventListener('click', () => {
+    const on = zoom.getAttribute('aria-pressed') !== 'true';
+    zoom.setAttribute('aria-pressed', String(on));
+    zoom.textContent = on ? 'Ajuster' : 'Zoom';
+    dlg.classList.toggle('is-zoomed', on);
+    if (on) full(current);
+  });
   dlg.addEventListener('close', () => document.documentElement.classList.remove('is-locked'));
   dlg.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); }

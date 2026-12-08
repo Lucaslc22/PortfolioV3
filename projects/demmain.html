@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="../css/style.css?v=a14e1f46">
+  <link rel="stylesheet" href="../css/style.css?v=7837fa90">
 </head>
 <body class="is-project">
   <!-- Page générée par tools/build.mjs depuis content/projects.json : modifier le JSON puis relancer le script. -->
@@ -48,9 +48,17 @@
       </div>
     </section>
 
-    <section class="viewer" aria-label="Visuel principal">
+    <section class="viewer" aria-label="Vidéo du projet">
       <div class="wrap">
-        <div class="frame"><img src="../img/opt/miniature-demmain.jpg" srcset="../img/opt/miniature-demmain-800.jpg 800w, ../img/opt/miniature-demmain.jpg 1920w" sizes="(min-width: 1360px) 1300px, 100vw" width="1920" height="1080" alt="deMMaIn" fetchpriority="high"></div>
+        <div class="film" id="video" data-film>
+        <div class="yt" data-yt>
+          <a class="yt__facade" href="https://www.youtube.com/watch?v=jIfyu5Q7QOA" target="_blank" rel="noopener" data-yt-play data-id="jIfyu5Q7QOA" data-title="deMMaIn — S'engager pour le territoire">
+            <img src="../img/opt/miniature-demmain.jpg" srcset="../img/opt/miniature-demmain-800.jpg 800w, ../img/opt/miniature-demmain.jpg 1920w" sizes="(min-width: 1360px) 1300px, 100vw" width="1920" height="1080" alt="" fetchpriority="high">
+            <span class="yt__play"><span class="yt__icon" aria-hidden="true"></span><span class="yt__label">Lire la vidéo<span class="sr"> : deMMaIn — S'engager pour le territoire (lecteur YouTube)</span></span></span>
+          </a>
+        </div>
+        <p class="film__meta"><span>deMMaIn · « S'engager pour le territoire : des actrices qui font vivre le lien local » · chaîne MMI Lannion</span><a class="link-light" href="https://www.youtube.com/watch?v=jIfyu5Q7QOA" target="_blank" rel="noopener">Regarder sur YouTube <span class="sr">(nouvel onglet)</span>↗</a></p>
+      </div>
       </div>
     </section>
 
@@ -84,18 +92,21 @@
     </section>
 
     
+    
+    
     <section class="facts wrap" aria-label="En chiffres">
       <dl class="facts__list">
         <div><dt>Intervenantes</dt><dd>2 voix</dd></div>
         <div><dt>Abordés</dt><dd>3 ODD</dd></div>
       </dl>
     </section>
+    
 
     <nav class="pnav" aria-label="Autres projets">
-      <a class="pnav__item" href="court-metrage.html">
-        <img src="../img/opt/court-metrage-800.jpg" srcset="../img/opt/court-metrage-800.jpg 800w, ../img/opt/court-metrage.jpg 1920w" sizes="50vw" width="1920" height="1202" alt="" loading="lazy" decoding="async">
+      <a class="pnav__item" href="a-l-west-fest.html">
+        <img src="../img/opt/affiche-alwestfest-800.jpg" srcset="../img/opt/affiche-alwestfest-800.jpg 800w, ../img/opt/affiche-alwestfest.jpg 1400w" sizes="50vw" width="1400" height="1974" alt="" loading="lazy" decoding="async">
         <span class="pnav__label">← Précédent</span>
-        <span class="pnav__title">Court métrage</span>
+        <span class="pnav__title">Affiche À l'West Fest</span>
       </a>
       <a class="pnav__item" href="ocean-arctique.html">
         <img src="../img/opt/glaciervfv2-800.jpg" srcset="../img/opt/glaciervfv2-800.jpg 800w, ../img/opt/glaciervfv2.jpg 1920w" sizes="50vw" width="1920" height="1080" alt="" loading="lazy" decoding="async">
@@ -119,6 +130,6 @@
       </div>
     </div>
   </footer>
-  <script src="../js/script.js?v=309213cf" defer></script>
+  <script src="../js/script.js?v=55ce585e" defer></script>
 </body>
 </html>

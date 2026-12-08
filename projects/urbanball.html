@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="../css/style.css?v=a14e1f46">
+  <link rel="stylesheet" href="../css/style.css?v=7837fa90">
 </head>
 <body class="is-project">
   <!-- Page générée par tools/build.mjs depuis content/projects.json : modifier le JSON puis relancer le script. -->
@@ -48,9 +48,17 @@
       </div>
     </section>
 
-    <section class="viewer" aria-label="Visuel principal">
+    <section class="viewer" aria-label="Vidéo du projet">
       <div class="wrap">
-        <div class="frame"><img src="../img/opt/miniature-urbanball.jpg" srcset="../img/opt/miniature-urbanball-800.jpg 800w, ../img/opt/miniature-urbanball.jpg 1536w" sizes="(min-width: 1360px) 1300px, 100vw" width="1536" height="1024" alt="UrbanBall" fetchpriority="high"></div>
+        <div class="film" id="video" data-film>
+        <div class="yt" data-yt>
+          <a class="yt__facade" href="https://www.youtube.com/watch?v=1ftPm0esnT4" target="_blank" rel="noopener" data-yt-play data-id="1ftPm0esnT4" data-title="UrbanBall — présentation des règles en 3D">
+            <img src="../img/projets/urbanball/yt.jpg" srcset="../img/projets/urbanball/yt-800.jpg 800w, ../img/projets/urbanball/yt.jpg 1280w" sizes="(min-width: 1360px) 1300px, 100vw" width="1280" height="720" alt="" fetchpriority="high">
+            <span class="yt__play"><span class="yt__icon" aria-hidden="true"></span><span class="yt__label">Lire la vidéo<span class="sr"> : UrbanBall — présentation des règles en 3D (lecteur YouTube)</span></span></span>
+          </a>
+        </div>
+        <p class="film__meta"><span>Vidéo 3D · Les règles et le terrain de l'UrbanBall · Blender et Mixamo</span><a class="link-light" href="https://www.youtube.com/watch?v=1ftPm0esnT4" target="_blank" rel="noopener">Regarder sur YouTube <span class="sr">(nouvel onglet)</span>↗</a></p>
+      </div>
       </div>
     </section>
 
@@ -83,6 +91,30 @@
       </div>
     </section>
 
+    <section class="duo wrap" aria-labelledby="duo-t">
+      <header class="bx-sec__head">
+        <p class="eyebrow"><span>Deux supports complémentaires</span></p>
+        <h2 class="section__title" id="duo-t">Écrire<br>et montrer</h2>
+        <p class="bx-sec__lead">Le projet associe deux réalisations : un article qui raconte et explique l'UrbanBall, et une vidéo 3D qui rend ses règles visibles. Le texte installe l'univers de 2050 ; l'image fait comprendre le jeu.</p>
+      </header>
+      <div class="duo__grid">
+          <article class="duo__item">
+            <p class="duo__kicker">Rédaction de contenus</p>
+            <h3 class="duo__title">L'article</h3>
+            <p class="duo__text">Publié sur le blog WordPress du projet, l'article adopte une structure hybride entre récit et contenu informatif pour présenter ce sport du futur, son terrain et ses joueurs.</p>
+            <p class="duo__note">« UrbanBall, l'avenir du sport en 2050 » · fuTUrIA · 15 décembre 2025</p>
+            <a class="btn" href="https://futuria2050.wordpress.com/2025/12/15/urbanball-lavenir-du-sport-en-2050/" target="_blank" rel="noopener">Lire l'article <span class="sr">(nouvel onglet)</span>↗</a>
+          </article>
+          <article class="duo__item">
+            <p class="duo__kicker">Production audiovisuelle 3D</p>
+            <h3 class="duo__title">La vidéo pédagogique</h3>
+            <p class="duo__text">Réalisée sur Blender, avec des personnages animés grâce à Mixamo, la vidéo montre les règles et le terrain en mouvement : ce que l'article décrit, le visiteur le voit.</p>
+            <p class="duo__note">Vidéo intégrée en haut de page, également publiée sur YouTube</p>
+            <a class="btn btn--ghost" href="#video">Voir la vidéo ↑</a>
+          </article>
+      </div>
+    </section>
+    
     
     <section class="facts wrap" aria-label="En chiffres">
       <dl class="facts__list">
@@ -90,6 +122,7 @@
         <div><dt>3D · Texte · Web</dt><dd>3 médiums</dd></div>
       </dl>
     </section>
+    
 
     <nav class="pnav" aria-label="Autres projets">
       <a class="pnav__item" href="ocean-arctique.html">
@@ -119,6 +152,6 @@
       </div>
     </div>
   </footer>
-  <script src="../js/script.js?v=309213cf" defer></script>
+  <script src="../js/script.js?v=55ce585e" defer></script>
 </body>
 </html>

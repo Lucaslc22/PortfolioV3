@@ -860,3 +860,127 @@ html.is-locked { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .bx-page img { transition: none; }
 }
+
+/* ==========================================================================
+   Vidéo du projet (module « film »), deux supports, projet associé
+   ========================================================================== */
+.film { display: grid; gap: 14px; max-width: 1180px; margin-inline: auto; }
+.film__video { width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); }
+.film__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; color: var(--on-night-2); font-family: var(--f-mono); font-size: var(--t-mono); letter-spacing: .04em; }
+.film__meta .link-light { font-family: var(--f-sans); font-size: var(--t-small); letter-spacing: 0; }
+
+.duo { padding-block: clamp(64px, 9vw, 112px) 0; }
+.duo__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.duo__item { display: grid; gap: 12px; align-content: start; padding: clamp(24px, 3.4vw, 40px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); }
+.duo__item + .duo__item { background: var(--night); color: var(--on-night); border-color: var(--night); }
+.duo__kicker { font-family: var(--f-mono); font-size: var(--t-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--pink-ink); }
+.duo__item + .duo__item .duo__kicker { color: var(--yellow); }
+.duo__title { font-size: var(--t-h3); font-weight: 750; line-height: 1.15; }
+.duo__text { max-width: 52ch; }
+.duo__note { font-size: var(--t-small); color: var(--ink-2); }
+.duo__item + .duo__item .duo__note { color: var(--on-night-2); }
+.duo__item .btn { justify-self: start; margin-top: 8px; }
+.duo__item + .duo__item .btn { --bg: var(--on-night); --fg: var(--night); border-color: var(--on-night); }
+.duo__item + .duo__item .btn:hover { --bg: var(--yellow); }
+
+.related { padding-block: clamp(48px, 7vw, 88px); }
+.related__card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 3vw, 40px); align-items: center; text-decoration: none; color: inherit; border-block: 1px solid var(--line); padding-block: 24px; }
+.related__media { display: block; overflow: hidden; border-radius: var(--radius); }
+.related__media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .6s var(--ease); }
+.related__card:hover .related__media img { transform: scale(1.03); }
+.related__body { display: grid; gap: 12px; }
+.related__text { font-size: clamp(1.25rem, 2.2vw, 1.75rem); font-weight: 700; line-height: 1.2; max-width: 30ch; }
+.related__title { font-family: var(--f-mono); font-size: var(--t-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.related__card:hover .related__text { color: var(--pink-ink); }
+.related__card:focus-visible { outline: 2px solid var(--pink); outline-offset: 6px; }
+
+/* ==========================================================================
+   Étude de cas UX/UI — Lannion Cœur de Ville (projects/lannion-coeur-de-ville-site.html)
+   ========================================================================== */
+.ux-intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.ux-intro .section__title { margin-top: 14px; }
+.ux-goals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; counter-reset: g; }
+.ux-goals li { counter-increment: g; display: grid; grid-template-columns: 2.4rem 1fr; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.ux-goals li::before { content: counter(g, decimal-leading-zero); font-family: var(--f-mono); font-size: var(--t-mono); color: var(--pink-ink); padding-top: .25em; }
+.ux-status { display: grid; grid-template-columns: auto 1fr; gap: 8px 24px; align-items: baseline; margin-top: clamp(32px, 5vw, 56px); padding: 18px 20px; border: 1px solid var(--line); border-left: 3px solid var(--yellow); border-radius: var(--radius); background: var(--paper-2); }
+.ux-status__label { display: inline-flex; align-items: center; gap: 10px; font-family: var(--f-mono); font-size: var(--t-mono); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.ux-status__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 4px rgba(235, 200, 110, .3); }
+.ux-skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.ux-skills li { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; font-size: var(--t-small); }
+
+.ux-da { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.ux-da__swatches { display: grid; gap: 10px; position: sticky; top: calc(var(--head-h) + 24px); }
+.ux-da__swatches li { display: flex; justify-content: space-between; align-items: end; min-height: 76px; padding: 12px 14px; border-radius: var(--radius); background: var(--c); color: #000; font-weight: 700; box-shadow: inset 0 0 0 1px var(--line); }
+.ux-da__swatches li:first-child, .ux-da__swatches li:nth-child(3) { color: #fff; }
+.ux-da__swatches li:first-child { min-height: 140px; }
+.ux-da__swatches span { font-family: var(--f-mono); font-size: var(--t-mono); font-weight: 400; }
+.ux-da__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.ux-da__list div { padding-block: 18px; border-top: 1px solid var(--line); }
+.ux-da__list dt { font-weight: 700; margin-bottom: 6px; }
+.ux-da__list dd { color: var(--ink-2); font-size: var(--t-small); line-height: 1.55; }
+
+.ux-cards { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px) 20px; }
+.ux-cards > li { grid-column: span 2; }
+.ux-cards--5 > li:nth-child(-n+2) { grid-column: span 3; }
+.ux-cards--4 > li { grid-column: span 3; }
+.ux-cards--2 > li { grid-column: span 2; }
+.ux-cards--2 > .ux-card--wide { grid-column: span 4; }
+.ux-card { display: grid; gap: 16px; align-content: start; }
+.ux-card--wide { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+.ux-card__title { font-size: var(--t-h3); font-weight: 750; line-height: 1.15; margin-bottom: 8px; }
+.ux-card__body p { color: var(--ink-2); max-width: 52ch; }
+.ux-feat { display: grid; gap: 8px; margin-top: 16px; }
+.ux-feat li { position: relative; padding-left: 22px; font-size: var(--t-small); }
+.ux-feat li::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 2px; background: var(--pink); }
+
+/* Aperçu dans une fenêtre de navigateur : la page défile au survol pour montrer toute sa longueur. */
+.ux-shot {
+  position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: 8px;
+  overflow: hidden; background: #fff; cursor: zoom-in; aspect-ratio: 16 / 11.5; box-shadow: 0 18px 40px rgba(21, 23, 28, .1);
+}
+.ux-shot__bar { position: absolute; inset: 0 0 auto; height: 22px; z-index: 1; background: var(--paper-2); border-bottom: 1px solid var(--line); }
+.ux-shot__bar::before { content: ""; position: absolute; left: 10px; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: var(--pink); box-shadow: 10px 0 0 var(--yellow), 20px 0 0 var(--blue); }
+.ux-shot img { position: absolute; inset: 22px 0 0; width: 100%; height: calc(100% - 22px); object-fit: cover; object-position: top; transition: object-position calc(var(--len, 3) * 1.6s) linear; }
+.ux-shot:hover img, .ux-shot:focus-visible img { object-position: bottom; }
+.ux-shot__zoom {
+  position: absolute; right: 12px; bottom: 12px; z-index: 1; padding: 8px 12px; border-radius: 999px;
+  background: var(--night); color: var(--on-night); font-family: var(--f-mono); font-size: var(--t-mono); letter-spacing: .06em; text-transform: uppercase;
+  opacity: .92; transition: transform .2s var(--ease);
+}
+.ux-shot:hover .ux-shot__zoom { transform: translateY(-2px); }
+.ux-shot:focus-visible { outline: 2px solid var(--pink); outline-offset: 4px; }
+.ux-pages .bx-page img { aspect-ratio: 800 / 560; }
+.ux-pages .bx-page { width: clamp(200px, 22vw, 260px); }
+
+/* Visionneuse des maquettes : une page à la fois, défilement vertical, zoom en taille réelle */
+.bx-viewer--tall .bx-slide { display: block; overflow-y: auto; overscroll-behavior: contain; padding: clamp(12px, 2vw, 24px) clamp(12px, 7vw, 96px) 72px; }
+.bx-viewer--tall .bx-slide img { display: block; width: min(100%, 1100px); max-width: none; max-height: none; height: auto; margin-inline: auto; border-radius: 4px; }
+.bx-viewer--tall.is-zoomed .bx-slide { overflow: auto; }
+.bx-viewer--tall.is-zoomed .bx-slide img { width: 2160px; max-width: none; margin-inline: 0; }
+.bx-viewer__zoom { font: 600 var(--t-small)/1 var(--f-sans); color: var(--on-night); background: transparent; border: 1px solid var(--line-night); border-radius: 999px; padding: 0 16px; min-height: 40px; cursor: pointer; }
+.bx-viewer__zoom[aria-pressed="true"] { background: var(--yellow); color: var(--night); border-color: var(--yellow); }
+.bx-viewer--tall .bx-viewer__nav { top: auto; bottom: 16px; translate: none; }
+
+@media (max-width: 1024px) {
+  .ux-intro, .ux-da, .related__card { grid-template-columns: 1fr; }
+  .ux-da__swatches { position: static; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ux-da__swatches li:first-child { min-height: 76px; }
+  .ux-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ux-cards > li, .ux-cards--5 > li:nth-child(-n+2), .ux-cards--4 > li, .ux-cards--2 > li { grid-column: span 1; }
+  .ux-cards--2 > .ux-card--wide, .ux-cards--5 > li:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 860px) {
+  .duo__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .ux-goals, .ux-da__list { grid-template-columns: 1fr; }
+  .ux-da__swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ux-cards { grid-template-columns: 1fr; }
+  .ux-cards > li, .ux-cards--5 > li:last-child, .ux-cards--2 > .ux-card--wide { grid-column: auto; }
+  .ux-card--wide { grid-template-columns: 1fr; }
+  .ux-status { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ux-shot img, .related__media img { transition: none; }
+  .ux-shot:hover img, .ux-shot:focus-visible img { object-position: top; }
+}
